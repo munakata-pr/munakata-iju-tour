@@ -254,10 +254,16 @@ button, input, select, textarea {
   padding-bottom: 120px;
   position: relative;
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 249, 255, 0.6) 100%), 
-              url('assets/hero_munakata.webp') no-repeat center 88%/cover;
+              url('assets/hero_cityscape.webp') no-repeat center 55%/cover;
   min-height: 80vh;
   display: flex;
   align-items: center;
+}
+
+/* トップだけ背景を横長の風景（川・田畑・街並み）に */
+.hero.hero--top {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 249, 255, 0.6) 100%),
+              url('assets/hero_panorama.webp') no-repeat center 60%/cover;
 }
 
 .hero-content {
@@ -413,6 +419,40 @@ button, input, select, textarea {
   font-size: 1.5rem;
   color: var(--text-dark);
   line-height: 1.8;
+}
+
+/* ツアー概要の開催日（第2回ページ）：日付を大きく目立たせる */
+.overview-date {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border: 1px solid var(--primary-color);
+  border-radius: var(--radius-md);
+  padding: 2px 14px;
+  margin-bottom: 4px;
+}
+
+.overview-date-dow {
+  font-size: 1.8rem;
+  margin-left: 2px;
+}
+
+/* ツアー概要の申込締切の行：赤い枠で目立たせる */
+.overview-deadline {
+  display: block;
+  margin: 8px 0;
+  padding: 8px 14px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--danger-strong, #dc2626);
+  background: #fef2f2;
+  border: 1px solid var(--danger-color);
+  border-radius: var(--radius-md);
 }
 
 .overview-note {
@@ -681,6 +721,20 @@ button, input, select, textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* 道の駅の行程：外観の下に小さく2枚（直売所の中・鯛） */
+.timeline-img-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+  max-width: calc(260px * 16 / 9); /* 外観の写真（高さ上限 260px の 16:9）と幅をそろえる */
+}
+
+.timeline-img-pair .timeline-img-wrap {
+  aspect-ratio: 4 / 3;
+  max-height: none;
 }
 
 .timeline-img-grid {
@@ -1570,7 +1624,11 @@ textarea.form-control {
   /* ヒーロー背景をスマホ向けの軽量画像に差し替え（表示速度対策） */
   .hero {
     background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 249, 255, 0.6) 100%),
-                url('assets/hero_munakata_sp.webp') no-repeat center 80%/cover;
+                url('assets/hero_cityscape_sp.webp') no-repeat center center/cover;
+  }
+  .hero.hero--top {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 249, 255, 0.6) 100%),
+                url('assets/hero_panorama_sp.webp') no-repeat center center/cover;
   }
 
   /* スケジュールを初期状態で折りたたむ */
@@ -2241,8 +2299,8 @@ h5 {
   }
 }
 
-/* 360px 以下は CTA を「申込む」に短縮（追従CTAと同じ文言） */
-@media (max-width: 360px) {
+/* 414px 以下は CTA を「申し込む」等に短縮（ロゴ「宗像市／暮らし体感バスツアー」を2行に収めるため） */
+@media (max-width: 414px) {
   .header-cta-long {
     display: none;
   }

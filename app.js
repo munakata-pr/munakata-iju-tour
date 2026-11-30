@@ -467,9 +467,18 @@ document.addEventListener('DOMContentLoaded', () => {
         clearError(accessSelect);
       }
 
-      // Validate Bento Count（第1回専用）
+      // Validate Place Status（第2回：今後のお住まいの検討状況・必須）
+      const placeStatusSelect = document.getElementById('place_status');
+      if (placeStatusSelect && placeStatusSelect.value === '') {
+        showError(placeStatusSelect, '今後のお住まいの検討状況を選択してください。');
+        isValid = false;
+      } else if (placeStatusSelect) {
+        clearError(placeStatusSelect);
+      }
+
+      // Validate Bento Count（欄があるときだけ。第2回は 2026-11-20 に昼食が調整中となり欄を外した）
       const bentoCountSelect = document.getElementById('bento_count');
-      if (TOUR1_FIELDS && bentoCountSelect && bentoCountSelect.value === '') {
+      if (bentoCountSelect && bentoCountSelect.value === '') {
         showError(bentoCountSelect, 'お弁当の注文の有無を選択してください。');
         isValid = false;
       } else if (bentoCountSelect) {
@@ -496,11 +505,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (!privacyAgree.checked) {
-        showError(privacyAgree, '個人情報の取扱方針および保険の適用への同意が必要です。');
+        showError(privacyAgree, privacyAgree.hasAttribute('data-includes-partner')
+          ? '規約と個人情報保護方針への同意が必要です。'
+          : '個人情報の取扱方針および保険の適用への同意が必要です。');
         isValid = false;
       } else {
         clearError(privacyAgree);
       }
+
+      // 第2回：参加が決まった方のお名前と世帯人数のハウスメーカー等への共有（規約8）。
+      // 11/24 から別の欄にせず、規約と個人情報保護方針への一括の同意（privacy_agree・data-includes-partner）に含める（市の依頼）。
+      // シートU列・管理者通知への記録は続けるため、一括の同意があれば partner_agree に「同意する」を送る
+      const partnerAgreed = privacyAgree.checked && privacyAgree.hasAttribute('data-includes-partner');
 
       const kidsUnivMediaAgree = document.getElementById('kids_univ_media_agree');
       if (TOUR1_FIELDS && kidsUnivMediaAgree && !kidsUnivMediaAgree.checked) {
@@ -563,9 +579,11 @@ document.addEventListener('DOMContentLoaded', () => {
           children: !TOUR1_FIELDS ? '' : (nChildren === 0 ? '0人（未就学児のみ・講座への参加なし）' : kidsParts.join('／')),
           companions_extra: extraCompanions.join('／'),
           car_count: carCountSelect ? carCountSelect.value : '',
-          bento_count: TOUR1_FIELDS && bentoCountSelect ? bentoCountSelect.value : '',
+          bento_count: bentoCountSelect ? bentoCountSelect.value : '',
           // --- 第2回の新項目（GAS側の列追加が必要） ---
           residence_city: cityInput ? cityInput.value.trim() : '',
+          place_status: placeStatusSelect ? placeStatusSelect.value : '',
+          partner_agree: partnerAgreed ? '同意する' : '',
           considering_area: document.getElementById('considering_area') ? document.getElementById('considering_area').value.trim() : '',
           move_timing: document.getElementById('move_timing') ? document.getElementById('move_timing').value : '',
           access_method: accessSelect ? accessSelect.value : '',
@@ -743,7 +761,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // セレクトは選択された時点でエラーを解除
-    ['tour_course', 'car_count', 'bento_count', 'access_method', 'companion_relationship', 'companion3_relationship', 'companion4_relationship', 'companion5_relationship'].forEach((id) => {
+    ['tour_course', 'car_count', 'bento_count', 'access_method', 'place_status', 'companion_relationship', 'companion3_relationship', 'companion4_relationship', 'companion5_relationship'].forEach((id) => {
       const el = document.getElementById(id);
       if (!el) return;
       el.addEventListener('change', () => {
