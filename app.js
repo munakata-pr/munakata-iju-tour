@@ -588,6 +588,8 @@ document.addEventListener('DOMContentLoaded', () => {
           move_timing: document.getElementById('move_timing') ? document.getElementById('move_timing').value : '',
           access_method: accessSelect ? accessSelect.value : '',
           allergy: document.getElementById('allergy') ? document.getElementById('allergy').value.trim() : '',
+          // 2026-12-02 「食物アレルギー」欄を「昼食について」に置き換え（GAS 版30 の X列 lunchNote）
+          lunch_note: document.getElementById('lunch_note') ? document.getElementById('lunch_note').value.trim() : '',
           how_found: Array.from(document.querySelectorAll('input[name="how_found"]:checked')).map((el) => el.value).join('／'),
           inquiry: document.getElementById('inquiry').value.trim()
         };
