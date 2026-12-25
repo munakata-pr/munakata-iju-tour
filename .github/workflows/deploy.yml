@@ -28,13 +28,33 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Stage public files only
+        run: |
+          rm -rf _site
+          mkdir -p _site/tour1 _site/tour2 _site/assets/tour1
+          cp index.html style.css app.js robots.txt sitemap.xml llms.txt CNAME googled334669975aee898.html _site/
+          cp tour1/index.html _site/tour1/
+          cp tour2/index.html _site/tour2/
+          # 公開ページで参照しているアセットのみを配信（開発スクリプト・未使用画像・元JPG/PNGを除外）
+          for f in \
+            favicon.png apple-touch-icon.png ogp.jpg \
+            hero_panorama.webp hero_cityscape.webp \
+            tour2_togo_station.webp tour2_michinoeki.webp tour2_michinoeki_market.webp tour2_michinoeki_tai.webp \
+            tour2_house.webp tour2_shokushin_cooking.webp tour2_shokushin_meal.webp tour2_ichigo.webp \
+            tour3_kyushoku.webp \
+            reception.webp kidsuniv_lecture.webp bus_interior.webp \
+            toyotahome_exterior.webp create_munakata.webp kidsuniv_closing.webp; do
+            cp "assets/$f" "_site/assets/$f"
+          done
+          cp assets/tour1/tour1_01.webp assets/tour1/tour1_02.webp _site/assets/tour1/
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment
