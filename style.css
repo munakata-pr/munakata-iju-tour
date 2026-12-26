@@ -135,8 +135,8 @@ h3 { font-size: var(--t-h3); font-weight: 700; line-height: 1.5; text-wrap: bala
 /* 文中のリンクも、指で押せる高さ（44px以上）にする。見た目は変えない */
 .note .txt-link, .pair .txt-link, .booking-tel .txt-link { position: relative; }
 .note .txt-link::after, .pair .txt-link::after, .booking-tel .txt-link::after { content: ""; position: absolute; inset: -12px 0; }
-.link[target="_blank"]::after,
-.ft-links a[target="_blank"]::after {
+/* 外のサイトへ出るリンクの矢印。最後の語とひとかたまりにして、矢印だけが次の行に落ちないようにする */
+.ext::after {
   content: "";
   display: inline-block;
   width: 0.72em;
