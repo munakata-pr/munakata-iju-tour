@@ -16,7 +16,7 @@
   </script>
 
   <title>第2回 1/16(土) いちご狩り＆住まい見学・参加無料（1/11締切）｜宗像市暮らし体感バスツアー</title>
-  <meta name="description" content="2027年1月16日(土)開催『第2回 宗像市暮らし体感ツアー』参加者募集中（1月11日(月)17:00締切・先着順・空きあり）。先輩のお宅訪問、食進会の昼食と先輩移住者交流会、宗像いちごファームでのいちご狩り。参加無料（いちご狩り込み・昼食代は別途）。">
+  <meta name="description" content="2027年1月16日(土)開催『第2回 宗像市暮らし体感バスツアー』参加者募集中（1月11日(月)17:00締切・先着順・空きあり）。先輩のお宅訪問、食進会の昼食と先輩移住者交流会、宗像いちごファームでのいちご狩り。参加無料（いちご狩り込み・昼食代は別途）。">
 
   <!-- Google Search Console 所有権確認（削除しないこと） -->
   <meta name="google-site-verification" content="DGMNTymvuTn0f_TJwOeBjIIE_rzc1Gw_IszMWSff6IQ">
@@ -192,726 +192,315 @@
   <!-- Favicon & Theme -->
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#14364B">
+  <meta name="theme-color" content="#FFFFFF">
 
-  <!-- Performance: Preload Hero Image & Non-blocking Fonts -->
+  <!-- 1画面目の写真を先に読む -->
   <link rel="preload" as="image" href="../assets/tour2_ichigo.webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap"></noscript>
 
-  <link rel="stylesheet" href="../style.css?v=2.1.0">
+  <link rel="stylesheet" href="../style.css?v=3.0.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">本文へスキップ</a>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="container header-container">
-      <a href="../" class="header-logo">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" class="icon"><path d="M5 17H4a1 1 0 0 1-1-1V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v9a1 1 0 0 1-1 1h-1"/><path d="M3 11h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M9.5 17.5h5"/></svg>
-        </span>
-        <span class="logo-text">
-          <span class="logo-main">宗像市<wbr>暮らし体感<wbr>バスツアー</span>
-          <span class="logo-sub">Munakata Life Bus Tour</span>
-        </span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="メインナビゲーション">
-        <ul class="nav-list">
-          <li><a href="#highlights" class="nav-link">体験内容</a></li>
-          <li><a href="#about" class="nav-link">ツアー概要</a></li>
-          <li><a href="#itinerary" class="nav-link">スケジュール</a></li>
-          <li><a href="#faq" class="nav-link">よくある質問</a></li>
-          <li><a href="#terms" class="nav-link">注意事項</a></li>
-          <li><a href="../" class="nav-link">事業トップへ</a></li>
-        </ul>
-        <div class="nav-mobile-cta">
-          <p class="nav-mobile-cta-note">2027年1月16日(土) 開催・参加無料<br>申込締切：<strong>1月11日(月)17:00</strong>（空きあり）</p>
-          <a href="#booking" class="btn btn-primary btn-sm">ツアーに申し込む</a>
-        </div>
-      </nav>
-
-      <a href="#booking" class="header-cta"><span class="header-cta-long">ツアーに</span>申し込む</a>
-
-      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-    <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="hd">
+    <a href="../" class="hd-name">宗像市<br class="sp">暮らし体感バスツアー</a>
+    <nav class="nav" id="nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="#itinerary">1日の流れ</a></li>
+        <li><a href="#about">参加条件と費用</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="../#tours">開催一覧</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <a href="#booking" class="hd-apply" data-when="open waitlist">申し込む</a>
+    <button type="button" class="burger" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
+    <!-- 1画面目 -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <nav class="breadcrumb" aria-label="パンくずリスト">
-              <a href="../">事業トップ</a>
-              <span aria-hidden="true">/</span>
-              <span aria-current="page">第2回 いちご狩りと住まい見学</span>
-            </nav>
-
-            <div class="hero-meta-row">
-              <span class="hero-kicker">宗像市 暮らし体感バスツアー 第2回</span>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span class="status-pill-text"><span class="phrase">まだお申し込みいただけます</span><span class="phrase">（空きあり）</span></span></span>
-            </div>
-
-            <h1 class="hero-title">
-              <span class="phrase">住む街、</span><span class="phrase">まだ迷っていますか？</span>
-            </h1>
-            <p class="hero-desc">
-              宗像に家を建てた先輩のお住まい見学、先輩移住者との昼食交流会、そして農園でのいちご狩り。宗像の日常を1日で体感する公式ツアーです。
-            </p>
-
-            <ul class="hero-facts">
-              <li class="hero-fact">
-                <span class="hero-fact-label">開催日</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/16(土)</span>
-                  <span class="hero-fact-note">9:30〜14:30頃・JR東郷駅</span>
-                </div>
-              </li>
-              <li class="hero-fact">
-                <span class="hero-fact-label">参加費</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value">無料</span>
-                  <span class="hero-fact-note">いちご狩り込み・昼食代別途</span>
-                </div>
-              </li>
-              <li class="hero-fact hero-fact--deadline">
-                <span class="hero-fact-label">申込締切</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/11 17:00</span>
-                  <span class="hero-fact-note">先着順（定員20名）・空きあり</span>
-                </div>
-              </li>
-            </ul>
-
-            <div class="hero-actions">
-              <a href="#booking" class="btn btn-primary">
-                ツアーに申し込む
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
-              <a href="#highlights" class="btn btn-secondary">体験内容・詳細を見る</a>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="hero-collage">
-              <figure class="hero-collage-item hero-collage-item--main hero-collage-item--ichigo">
-                <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培で赤く実るいちご" width="1200" height="675" fetchpriority="high" decoding="async">
-                <figcaption class="hero-collage-label">宗像いちごファーム</figcaption>
-              </figure>
-              <figure class="hero-collage-item">
-                <img src="../assets/tour2_shokushin_meal.webp" alt="宗像市食生活改善推進会（食進会）がつくった地元魚料理" width="800" height="600" decoding="async">
-                <figcaption class="hero-collage-label">地元の手料理</figcaption>
-              </figure>
-              <figure class="hero-collage-item hero-collage-item--city">
-                <picture>
-                  <source media="(max-width: 768px)" srcset="../assets/hero_cityscape_sp.webp" width="720" height="960">
-                  <img src="../assets/hero_cityscape.webp" alt="JR東郷駅と宗像市の街並み" width="1600" height="900" decoding="async">
-                </picture>
-                <figcaption class="hero-collage-label">JR東郷駅と街並み</figcaption>
-              </figure>
-            </div>
-          </div>
+      <div class="hero-text">
+        <nav class="crumb" aria-label="パンくずリスト">
+          <a href="../">トップ</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">第2回 いちご狩りと住まい見学</span>
+        </nav>
+        <h1>住む街、<br>まだ迷って<br class="pc">いますか？</h1>
+        <p class="lead">宗像に家を建てた先輩の<span class="nb">お住まい見学</span>、先輩移住者との昼食交流会、そして農園でのいちご狩り。宗像の日常を1日で体感する公式ツアーです。</p>
+        <dl class="facts">
+          <div><dt>開催日</dt><dd><span class="nb gap"><span class="pc">2027年</span>1月16日（土）</span> <span class="nb">9:30〜14:30頃</span></dd></div>
+          <div><dt>参加費</dt><dd>無料（昼食代は別途）</dd></div>
+          <div><dt>申込締切</dt><dd><span class="nb gap">1月11日（月）17:00</span> <span class="nb">先着20名</span></dd></div>
+        </dl>
+        <p class="status" data-when="open">まだお申し込みいただけます（空きあり）</p>
+        <p class="status" data-when="waitlist" hidden>定員に達したため、キャンセル待ちで受け付けています</p>
+        <p class="status" data-when="closed" hidden>第2回の申し込み受付は終了しました</p>
+        <div class="go">
+          <a class="btn" href="#booking" data-when="open waitlist">ツアーに申し込む</a>
+          <a class="link" href="#itinerary">1日の流れを見る</a>
         </div>
+      </div>
+      <div class="hero-photo">
+        <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームで赤く実るいちご" width="1200" height="675" fetchpriority="high" decoding="async">
       </div>
     </section>
 
-    <!-- 4つの体験ハイライト（写真重複ゼロのエディトリアル・インデックス） -->
-    <section id="highlights" class="section section--surface section--compact">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">01</span>
-            <span class="section-subtitle">Highlights</span>
+    <!-- 1日の流れ -->
+    <section id="itinerary">
+      <div class="row">
+        <div class="row-l"><h2>9時半から5時間、<br>宗像の日常をめぐる。</h2></div>
+        <div class="row-r"><p class="lead">観光パンフレットでは見えない宗像の日常の「食・住まい・人・<span class="nb">実り」を、</span>貸切バスで巡ります。行程は、天候や交通状況などにより一部変わる場合があります。</p></div>
+      </div>
+
+      <article class="stop">
+        <div class="stop-text">
+          <p class="time">9:30</p>
+          <h3><span class="nb">JR東郷駅</span>に集合</h3>
+          <p><span class="nb">JR東郷駅</span>に集合し、受付のあと貸切バスで出発します。</p>
+        </div>
+        <div class="photos">
+          <div><img src="../assets/tour2_togo_station.webp" alt="JR東郷駅の外観" width="1200" height="675" loading="lazy" decoding="async"></div>
+        </div>
+      </article>
+
+      <article class="stop" id="step-michinoeki">
+        <div class="stop-text">
+          <p class="time">10:00<small>〜10:30</small></p>
+          <h3><span class="nb">道の駅むなかた</span></h3>
+          <p>地元の農家さんや漁師さんが出品する直売所でお買い物（ご購入は各自のご負担です）。生鮮品を<span class="nb">お持ち帰り</span>の方は、クーラーボックス等をご持参ください。</p>
+        </div>
+        <div class="photos photos--3">
+          <div><img src="../assets/tour2_michinoeki_market.webp" alt="道の駅むなかたの直売所の中" width="800" height="600" loading="lazy" decoding="async"></div>
+          <div><img src="../assets/tour2_michinoeki.webp" alt="道の駅むなかたの外観" width="1200" height="675" loading="lazy" decoding="async"></div>
+          <div><img src="../assets/tour2_michinoeki_tai.webp" alt="道の駅むなかたに並ぶ新鮮な鯛" width="800" height="600" loading="lazy" decoding="async"></div>
+        </div>
+      </article>
+
+      <article class="stop" id="step-house">
+        <div class="stop-text">
+          <p class="time">10:50<small>〜11:40</small></p>
+          <h3>先輩のお宅訪問</h3>
+          <p>宗像に家を建てたご家族のお住まいを見学します。間取りや暮らしの工夫、エリア選びの決め手などを直接お聞きください。</p>
+          <p class="note">訪問先は、参加が決まった方にお知らせします。写真はイメージで、実際の訪問先とは異なります。</p>
+        </div>
+        <div class="photos">
+          <div><img src="../assets/tour2_house.webp" alt="新しい戸建て住宅の外観（イメージ）" width="1200" height="675" loading="lazy" decoding="async"></div>
+        </div>
+      </article>
+
+      <article class="stop" id="step-lunch">
+        <div class="stop-text">
+          <p class="time">12:00<small>〜13:00</small></p>
+          <h3>昼食・<span class="nb">先輩移住者との交流会</span></h3>
+          <p>宗像市<wbr>食生活改善推進会（食進会）の皆さんが用意する昼食をとりながら、先輩移住者と交流します。子育て・仕事・暮らしのことを気軽に質問できます。市の担当者から、住まいの支援制度（空き家・空き地バンク、中古住宅の購入補助など）もご説明します。</p>
+          <p class="note">会場は赤間地区<wbr>コミュニティ・センターです。写真は食進会の勉強会の様子で、当日のメニューとは異なります。写真：宗像経済新聞</p>
+        </div>
+        <div class="photos photos--2">
+          <div><img src="../assets/tour2_shokushin_meal.webp" alt="食進会の皆さんがつくった魚料理（ブリの照り焼き丼・ブリ大根・みそ汁など）" width="800" height="600" loading="lazy" decoding="async"></div>
+          <div><img src="../assets/tour2_shokushin_cooking.webp" alt="食進会の皆さんの調理の様子（魚の粗の下ごしらえ）" width="800" height="600" loading="lazy" decoding="async"></div>
+        </div>
+      </article>
+
+      <article class="farm" id="ichigo">
+        <div class="farm-l">
+          <p class="time">13:25<small>〜14:15</small></p>
+          <h3><span class="nb">宗像いちごファーム</span></h3>
+        </div>
+        <div class="farm-r">
+          <p><span class="nb">2027年1月5日</span>に開園する、宗像市池浦のいちご農園です。運営するお二人は宮崎県の出身。農業の経験がないところから就農し、2024年4月に宗像へ移住しました。</p>
+          <p>移住して農園を始めるまでのお話を伺ったあと、高設栽培のハウスの中でいちご狩り（約40分）をお楽しみください。<span class="nb">雨の日も</span>実施します。</p>
+          <div class="farm-links">
+            <a class="link" href="https://munakata.keizai.biz/headline/779/" target="_blank" rel="noopener noreferrer">宗像経済新聞の紹介記事</a>
+            <a class="link" href="https://munakata-itchigofarm.com/" target="_blank" rel="noopener noreferrer">農園の公式サイト</a>
           </div>
-          <h2 class="section-title"><span class="phrase">この1日で体感できる</span><span class="phrase">4つの時間</span></h2>
-          <span class="section-rule" aria-hidden="true"></span>
-          <p class="section-lead">観光パンフレットでは見えない宗像の日常の「食・住まい・人・実り」を、貸切バスで巡ります。</p>
         </div>
+      </article>
 
-        <div class="highlights-grid reveal">
-          <a href="#step-michinoeki" class="highlight-card">
-            <div class="highlight-top">
-              <span class="highlight-num">01</span>
-              <span class="highlight-time">10:00</span>
-            </div>
-            <h3 class="highlight-title">道の駅むなかた</h3>
-            <p class="highlight-desc">地元の農家・漁師の直売所で、宗像の食の豊かさを体感。</p>
-            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
-
-          <a href="#step-house" class="highlight-card">
-            <div class="highlight-top">
-              <span class="highlight-num">02</span>
-              <span class="highlight-time">10:50</span>
-            </div>
-            <h3 class="highlight-title">先輩のお宅訪問</h3>
-            <p class="highlight-desc">宗像に家を建てたご家族宅を見学。エリア選びや間取りを質問。</p>
-            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
-
-          <a href="#step-lunch" class="highlight-card">
-            <div class="highlight-top">
-              <span class="highlight-num">03</span>
-              <span class="highlight-time">12:00</span>
-            </div>
-            <h3 class="highlight-title">食進会の昼食＆交流</h3>
-            <p class="highlight-desc">先輩移住者と食卓を囲み、子育て・仕事・市の支援制度を確認。</p>
-            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
-
-          <a href="#ichigo" class="highlight-card">
-            <div class="highlight-top">
-              <span class="highlight-num">04</span>
-              <span class="highlight-time">13:25</span>
-            </div>
-            <h3 class="highlight-title">宗像いちごファーム</h3>
-            <p class="highlight-desc">移住して就農したお二人のお話と、高設ハウスでのいちご狩り。</p>
-            <span class="highlight-jump">詳しく見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
-          </a>
+      <article class="stop stop--end">
+        <div class="stop-text">
+          <p class="time">14:30<small>頃</small></p>
         </div>
+        <div class="stop-last">
+          <h3><span class="nb">JR東郷駅</span>で解散</h3>
+          <p><span class="nb">JR東郷駅</span>へ戻り、14:30頃に解散します。</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- 第1回に参加した方の声 -->
+    <section id="voices">
+      <div class="row">
+        <div class="row-l">
+          <h2>第1回に<br class="pc"><span class="nb">参加した方の声</span></h2>
+        </div>
+        <div class="row-r quotes">
+          <blockquote><p>子どもが<span class="nb">「とても楽しかった、</span><span class="nb">また行きたい」と</span>言ってました！何を学んだかを教えてくれて、大人が勉強になりました！</p></blockquote>
+          <blockquote><p>実際に自治体の方々とお話でき、あたたかさ、市民と一緒に町を<span class="nb">作り上げるという</span>姿勢に感動しました。こんな行政ははじめてです！（中略）実際に子どもたちもとてもいい体験をさせていただき、家族全員が満足できました。</p></blockquote>
+          <p class="note" style="margin-top:24px"><span class="nb">2026年11月3日</span>に開催した第1回ツアーの参加者アンケートより</p>
+        </div>
+      </div>
+      <div class="pair">
+        <figure>
+          <div class="pair-img"><img src="../assets/tour1/tour1_02.webp" alt="第1回ツアーでモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async"></div>
+          <figcaption>第1回の住まい見学</figcaption>
+        </figure>
+        <figure>
+          <div class="pair-img"><img src="../assets/tour1/tour1_01.webp" alt="第1回ツアーでむなかた子ども大学の会場を見学する参加者" width="1200" height="900" loading="lazy" decoding="async"></div>
+          <figcaption>第1回で見学した「<span class="nb">むなかた子ども大学</span>」の会場 <br class="sp"><a class="txt-link" href="../tour1/"><span class="nb">第1回の開催記録を見る</span></a></figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- Overview Section -->
-    <section id="about" class="section section--canvas">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">02</span>
-            <span class="section-subtitle">Overview</span>
+    <!-- 参加条件と費用 -->
+    <section class="row" id="about">
+      <div class="row-l"><h2>参加条件と費用</h2></div>
+      <div class="row-r">
+        <dl class="spec">
+          <div>
+            <dt>参加できる方</dt>
+            <dd>
+              <p>宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）。宗像市とほかのまちで住む場所を迷っている方も歓迎します。</p>
+            </dd>
           </div>
-          <h2 class="section-title">ツアー概要</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <div class="overview-card reveal">
-          <dl class="overview-dl">
-            <dt>開催日</dt>
+          <div>
+            <dt>参加費</dt>
             <dd>
-              <span class="overview-date-badge">2027年1月16日<span class="overview-date-dow">(土)</span></span><br>
-              9:30〜14:30頃（JR東郷駅 集合・解散）
+              <p><strong>無料</strong>（いちご狩りを含みます）。</p>
+              <p class="note">集合場所までの交通費・駐車料金、<span class="nb">道の駅</span>でのお買い物は各自のご負担です。</p>
             </dd>
-
-            <dt>参加条件</dt>
+          </div>
+          <div>
+            <dt>昼食代</dt>
             <dd>
-              宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）。宗像市とほかのまちで住む場所を迷っている方も歓迎します。
+              <p class="price"><span>大人（中学生以上）</span><b>1,000円</b></p>
+              <p class="price"><span>小学生</span><b>500円</b></p>
+              <p class="price"><span>未就学のお子様</span><b>無料</b></p>
+              <p>当日会場で事務局にお支払いください。宗像市<wbr>食生活改善推進会（食進会）の皆さんが用意します（会場：赤間地区<wbr>コミュニティ・センター／宗像市<span class="nb">赤間2丁目3-1</span>）。</p>
+              <p class="note">未就学のお子様は、普通のお食事を召し上がれる場合に無料でご用意します。乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。</p>
+              <p class="note">昼食は個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</p>
             </dd>
-
-            <dt>参加費・昼食</dt>
+          </div>
+          <div>
+            <dt>定員</dt>
             <dd>
-              <p><strong>参加無料</strong>（いちご狩りを含みます）。</p>
-              <p style="margin-top: 8px;">昼食は、宗像市食生活改善推進会（食進会）の皆さんが用意します（会場：赤間地区コミュニティ・センター／宗像市赤間2丁目3-1）。昼食代は当日会場で事務局にお支払いください。</p>
-              <div class="fee-mini-grid">
-                <div class="fee-mini-item">
-                  <span class="fee-mini-label">大人（中学生以上）</span>
-                  <span class="fee-mini-price tnum">1,000円</span>
-                  <span class="fee-mini-sub">当日会場でお支払い</span>
-                </div>
-                <div class="fee-mini-item">
-                  <span class="fee-mini-label">小学生</span>
-                  <span class="fee-mini-price tnum">500円</span>
-                  <span class="fee-mini-sub">当日会場でお支払い</span>
-                </div>
-                <div class="fee-mini-item">
-                  <span class="fee-mini-label">未就学のお子様</span>
-                  <span class="fee-mini-price">無料</span>
-                  <span class="fee-mini-sub">普通食の場合／乳幼児は各自準備</span>
-                </div>
-              </div>
-              <div class="note-list">
-                <span>※乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。</span>
-                <span>※昼食は個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</span>
-                <span>※集合場所までの交通費・駐車料金、道の駅でのお買い物も各自のご負担です。</span>
-              </div>
+              <p>合計20名（1組最大5名・大人とお子様の合計）。先着順で受け付け、定員に達したあとのお申し込みはキャンセル待ちとして承ります（空きが出た場合に、受付順にご連絡します）。</p>
+              <p class="note">6名以上をご希望の場合は事務局へご相談ください。</p>
             </dd>
-
-            <dt>定員・申込方式</dt>
-            <dd>
-              <p class="availability-callout">
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                <span>現在、まだお申し込みいただけます（空きあり）。</span>
-              </p>
-              <p>合計20名（1組最大5名・大人とお子様の合計）。<strong>先着順</strong>で受け付け、定員に達したあとのお申し込みはキャンセル待ちとして承ります（空きが出た場合に、受付順にご連絡します）。</p>
-              <p style="margin-top: 6px;">参加の可否は、締切後の1月12日(火)までにメールでご連絡します。お申し込みが2組に満たない場合は中止とし、同じく1月12日(火)までにご連絡します。</p>
-              <strong class="overview-deadline">
-                <span class="phrase">【第2回】</span><span class="phrase">2027年1月16日(土)開催分：</span><span class="phrase">1月11日(月)17:00締切・</span><span class="phrase">先着順</span>
-              </strong>
-              <div class="note-list">
-                <span>※1組最大5名（大人・お子様の合計）。6名以上をご希望の場合は事務局へご相談ください。</span>
-              </div>
-            </dd>
-
+          </div>
+          <div>
+            <dt>参加の可否</dt>
+            <dd><p>締切後の<span class="nb">1月12日（火）</span>までにメールでご連絡します。お申し込みが2組に満たない場合は中止とし、同じく<span class="nb">1月12日（火）</span>までにご連絡します。</p></dd>
+          </div>
+          <div>
             <dt>天候</dt>
-            <dd>雨天決行（いちご狩りはハウス内です）。荒天などで中止する場合は前日までにメールでお知らせします。</dd>
+            <dd><p>雨天決行（いちご狩りはハウス内です）。荒天などで中止する場合は前日までにメールでお知らせします。</p></dd>
+          </div>
+          <div>
+            <dt>保険</dt>
+            <dd><p>万が一の事故に備え、参加者全員に保険を適用します（保険代は主催者（宗像市）負担）。</p></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-            <dt>保険について</dt>
-            <dd>万が一の事故に備え、参加者全員に保険を適用します（保険代は主催者（宗像市）負担）。</dd>
-          </dl>
+    <!-- よくある質問（文を変えるときは、上の FAQPage の構造化データも同じ内容に直す） -->
+    <section class="row" id="faq">
+      <div class="row-l"><h2>よくある質問</h2></div>
+      <div class="row-r">
+        <div class="fold">
+          <details>
+            <summary>宗像市とほかのまちで住む場所を迷っている段階でも参加できますか？</summary>
+            <div class="fold-body"><p>はい、歓迎します。宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）<span class="nb">であれば、</span>他市町と比較検討中の段階でもご参加いただけます。</p></div>
+          </details>
+          <details>
+            <summary>参加費は本当に無料ですか？当日かかる費用はありますか？</summary>
+            <div class="fold-body"><p>ツアー参加費・いちご狩り体験・旅行傷害保険料は無料です。昼食代のみ別途必要で、大人（中学生以上）1,000円・小学生500円を当日会場で事務局にお支払いいただきます。<span class="nb">JR東郷駅</span>までの交通費・駐車料金、<span class="nb">道の駅</span>でのお買い物も各自のご負担です。</p></div>
+          </details>
+          <details>
+            <summary>未就学児や乳幼児と一緒に参加できますか？食事はどうなりますか？</summary>
+            <div class="fold-body"><p>はい、未就学児や乳幼児のお子様もご一緒に参加いただけます（1組最大5名・大人とお子様の合計）。普通のお食事を召し上がれる未就学のお子様は無料で昼食をご用意します。乳幼児など普通のお食事が難しいお子様のお食事（離乳食等）は各自でご準備ください。</p></div>
+          </details>
+          <details>
+            <summary>昼食で食物アレルギーに対応してもらえますか？</summary>
+            <div class="fold-body"><p>申し訳ありませんが、食進会が用意する昼食は個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方はお食事をお出しできない場合があります（その場合は各自でご準備ください）。昼食をとらない方がいる場合は、下のフォームの「昼食について」欄にご記入ください。</p></div>
+          </details>
+          <details>
+            <summary>雨が降った場合は中止になりますか？</summary>
+            <div class="fold-body"><p>雨天決行です。いちご狩りは高設栽培のハウス内で行うため、雨の日でも安心してお楽しみいただけます。荒天などで中止する場合は、前日までにメールでお知らせします。</p></div>
+          </details>
+          <details>
+            <summary>車で<span class="nb">JR東郷駅</span>へ行けますか？専用駐車場はありますか？</summary>
+            <div class="fold-body"><p>お車でもお越しいただけますが、専用の駐車場はありません。<span class="nb">JR東郷駅</span>周辺の有料駐車場をご利用ください（駐車料金は各自のご負担です）。</p></div>
+          </details>
+          <details>
+            <summary>申し込んだらすぐ参加確定に<wbr>なりますか？いつ連絡が来ますか？</summary>
+            <div class="fold-body"><p>送信直後に受付確認メールをお送りしますが、その時点では参加確定ではありません。先着順（定員合計20名）で受け付け、申込締切（<span class="nb">1月11日（月）17:00</span>）後の<strong><span class="nb">1月12日（火）</span>まで</strong>に参加の可否を事務局からメールでご連絡します。定員に達したあとはキャンセル待ちとして承ります。</p></div>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- 宗像いちごファーム Section (Editorial 2-Column Story) -->
-    <section id="ichigo" class="section section--surface">
-      <div class="container">
-        <div class="feature-story reveal">
-          <div class="feature-media">
-            <div class="feature-photo">
-              <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培のいちご" width="1200" height="675" loading="lazy" decoding="async">
+    <!-- 申し込み -->
+    <section class="booking" id="booking">
+      <div class="row">
+        <div class="row-l">
+          <div class="row-l-in">
+            <h2 data-when="open waitlist">ツアーに申し込む</h2>
+            <h2 data-when="closed" hidden>お申し込みについて</h2>
+            <div data-when="open waitlist">
+              <p>第2回 <span class="nb">2027年1月16日（土）</span>開催分です。申込締切は<strong><span class="nb">1月11日（月）17:00</span></strong>。先着順で受け付け、<span class="nb">1月12日（火）</span>までに参加の可否をメールでご連絡します（定員後はキャンセル待ち）。</p>
             </div>
-            <p class="feature-credit">写真：宗像経済新聞</p>
-          </div>
-
-          <div class="feature-body">
-            <div class="section-header section-header--left" style="margin-bottom: 20px;">
-              <div class="section-eyebrow">
-                <span class="section-index">03</span>
-                <span class="section-subtitle">Munakata Ichigo Farm</span>
-              </div>
-              <h2 class="section-title">宗像いちごファームとは</h2>
-              <span class="section-rule" aria-hidden="true"></span>
-            </div>
-
-            <p class="feature-lead">
-              2027年1月5日に開園する、宗像市池浦のいちご農園です。運営するお二人は宮崎県の出身。農業の経験がないところから就農し、2024年4月に宗像へ移住しました。移住して仕事をつくった先輩として、宗像を選んだ理由や暮らしの実感をお話しいただきます。
-            </p>
-
-            <div class="feature-facts">
-              <div class="feature-fact-box">
-                <h3>
-                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/><line x1="8" y1="19" x2="8" y2="21"/><line x1="12" y1="17" x2="12" y2="19"/><line x1="16" y1="19" x2="16" y2="21"/></svg>
-                  高設栽培で雨の日も安心
-                </h3>
-                <p>ハウス内でのいちご狩りのため、天気を気にせずお子様ともお楽しみいただけます。</p>
-              </div>
-              <div class="feature-fact-box">
-                <h3>
-                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  お話のあと約40分の体験
-                </h3>
-                <p>移住・就農のリアルな話を伺ったあと、いちご狩りを満喫できます。</p>
-              </div>
-            </div>
-
-            <div class="feature-links">
-              <a href="https://munakata.keizai.biz/headline/779/" target="_blank" rel="noopener noreferrer" class="ext-link-card">
-                宗像経済新聞の紹介記事を読む
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="https://munakata-itchigofarm.com/" target="_blank" rel="noopener noreferrer" class="ext-link-card">
-                宗像いちごファーム公式サイト
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Itinerary Section (Compact Editorial 2-Column Timeline) -->
-    <section id="itinerary" class="section section--canvas">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">04</span>
-            <span class="section-subtitle">Schedule</span>
-          </div>
-          <h2 class="section-title">当日のスケジュール</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <p class="itinerary-note">※【第2回】2027年1月16日(土)開催の行程です。天候や交通状況等により一部変更となる場合があります。</p>
-
-        <div class="timeline">
-          <div class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card timeline-split">
-              <div class="timeline-body">
-                <div class="timeline-head">
-                  <span class="timeline-time">09:30</span>
-                  <h3 class="timeline-title">JR東郷駅 集合・受付</h3>
-                </div>
-                <p class="timeline-desc">JR東郷駅に集合し、受付のあと貸切バスで出発します。</p>
-              </div>
-              <div class="timeline-media-col">
-                <div class="timeline-media">
-                  <img src="../assets/tour2_togo_station.webp" alt="JR東郷駅の外観" width="1200" height="675" loading="lazy" decoding="async">
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal" id="step-michinoeki">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card timeline-split">
-              <div class="timeline-body">
-                <div class="timeline-head">
-                  <span class="timeline-time">10:00 〜 10:30</span>
-                  <h3 class="timeline-title">道の駅むなかた</h3>
-                </div>
-                <p class="timeline-desc">
-                  地元の農家さんや漁師さんが出品する直売所でお買い物（ご購入は各自のご負担です）。生鮮品をお持ち帰りの方は、クーラーボックス等をご持参ください。
-                </p>
-              </div>
-              <div class="timeline-media-col">
-                <div class="timeline-media">
-                  <img src="../assets/tour2_michinoeki.webp" alt="道の駅むなかたの外観" width="1200" height="675" loading="lazy" decoding="async">
-                </div>
-                <div class="timeline-media-pair">
-                  <div class="timeline-media">
-                    <img src="../assets/tour2_michinoeki_market.webp" alt="道の駅むなかたの直売所の中" width="800" height="600" loading="lazy" decoding="async">
-                  </div>
-                  <div class="timeline-media">
-                    <img src="../assets/tour2_michinoeki_tai.webp" alt="道の駅むなかたに並ぶ新鮮な鯛" width="800" height="600" loading="lazy" decoding="async">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal" id="step-house">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card timeline-split">
-              <div class="timeline-body">
-                <div class="timeline-head">
-                  <span class="timeline-time">10:50 〜 11:40</span>
-                  <h3 class="timeline-title">先輩のお宅訪問</h3>
-                </div>
-                <p class="timeline-desc">
-                  宗像に家を建てたご家族のお住まいを見学します。間取りや暮らしの工夫、エリア選びの決め手などを直接お聞きください。
-                  <span class="timeline-subnote">※訪問先は、参加が決まった方にお知らせします。</span>
-                </p>
-              </div>
-              <div class="timeline-media-col">
-                <div class="timeline-media">
-                  <img src="../assets/tour2_house.webp" alt="新しい戸建て住宅の外観（イメージ）" width="1200" height="675" loading="lazy" decoding="async">
-                </div>
-                <span class="media-caption">※写真はイメージです。実際の訪問先とは異なります。</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal" id="step-lunch">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card timeline-split">
-              <div class="timeline-body">
-                <div class="timeline-head">
-                  <span class="timeline-time">12:00 〜 13:00</span>
-                  <h3 class="timeline-title">昼食・先輩移住者との交流会</h3>
-                </div>
-                <p class="timeline-desc">
-                  食進会の皆さんが用意する昼食をとりながら、先輩移住者と交流します。子育て・仕事・暮らしのことを気軽に質問できます。市の担当者から、住まいの支援制度（空き家・空き地バンク、中古住宅の購入補助など）もご説明します。
-                  <span class="timeline-subnote">※会場：赤間地区コミュニティ・センター／昼食代：大人（中学生以上）1,000円・小学生500円（当日会場で事務局にお支払い）。普通食の未就学児は無料・乳幼児等は各自準備。個別の食物アレルギーへの対応はできません。</span>
-                </p>
-              </div>
-              <div class="timeline-media-col">
-                <div class="timeline-media-pair timeline-media-pair--solo">
-                  <div class="timeline-media">
-                    <img src="../assets/tour2_shokushin_cooking.webp" alt="食進会の皆さんの調理の様子（魚の粗の下ごしらえ）" width="800" height="600" loading="lazy" decoding="async">
-                  </div>
-                  <div class="timeline-media">
-                    <img src="../assets/tour2_shokushin_meal.webp" alt="食進会の皆さんがつくった魚料理（ブリの照り焼き丼・ブリ大根・みそ汁など）" width="800" height="600" loading="lazy" decoding="async">
-                  </div>
-                </div>
-                <span class="media-caption">※写真は食進会の勉強会の様子です（当日メニューとは異なります）。写真：宗像経済新聞</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal" id="step-ichigo">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">13:25 〜 14:15</span>
-                <h3 class="timeline-title">宗像いちごファーム（お話＆いちご狩り）</h3>
-              </div>
-              <p class="timeline-desc">
-                運営者のお二人から、宗像に移住して農園を始めるまでのお話を伺ったあと、高設栽培のハウス内でいちご狩り（約40分）をお楽しみください（雨の日も実施）。<br>
-                <a href="#ichigo" class="inline-link">農園の詳しい紹介を見る</a>　／　<a href="https://munakata-itchigofarm.com/" target="_blank" rel="noopener noreferrer" class="inline-link">宗像いちごファーム公式サイト</a>
-              </p>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">14:30頃</span>
-                <h3 class="timeline-title">JR東郷駅にて解散</h3>
-              </div>
-              <p class="timeline-desc">JR東郷駅へ戻り、14:30頃に解散します。お疲れ様でした。</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 第1回 参加者の声（フォーム前の社会的証明） -->
-    <section id="voices" class="section section--warm">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">05</span>
-            <span class="section-subtitle">Voices from 1st Tour</span>
-          </div>
-          <h2 class="section-title"><span class="phrase">前回（第1回）</span><span class="phrase">参加者の声</span></h2>
-          <span class="section-rule" aria-hidden="true"></span>
-          <p class="section-lead">2026年11月3日に開催した第1回ツアーの参加者アンケートより抜粋しています。</p>
-        </div>
-
-        <div class="voices-layout reveal">
-          <div class="voice-list">
-            <blockquote class="voice-card">
-              <span class="voice-quote-mark" aria-hidden="true">“</span>
-              <p>実際に自治体の方々とお話でき、あたたかさ、市民と一緒に町を作り上げるという姿勢に感動しました。こんな行政ははじめてです！（中略）実際に子どもたちもとてもいい体験をさせていただき、家族全員が満足できました。</p>
-              <cite>第1回 参加者アンケートより</cite>
-            </blockquote>
-            <blockquote class="voice-card">
-              <span class="voice-quote-mark" aria-hidden="true">“</span>
-              <p>子どもが「とても楽しかった、また行きたい」と言ってました！何を学んだかを教えてくれて、大人が勉強になりました！</p>
-              <cite>第1回 参加者アンケートより</cite>
-            </blockquote>
-          </div>
-
-          <div class="gallery-grid">
-            <figure class="gallery-card">
-              <div class="gallery-media">
-                <img src="../assets/tour1/tour1_02.webp" alt="第1回ツアーでモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async">
-              </div>
-              <figcaption>第1回の住まい見学の様子</figcaption>
-            </figure>
-            <figure class="gallery-card">
-              <div class="gallery-media">
-                <img src="../assets/tour1/tour1_01.webp" alt="第1回ツアーでむなかた子ども大学の会場を見学する参加者" width="1200" height="900" loading="lazy" decoding="async">
-              </div>
-              <figcaption>第1回イベント会場の見学</figcaption>
-            </figure>
+            <p class="status" data-when="open">まだお申し込みいただけます（空きあり）</p>
+            <p class="status" data-when="waitlist" hidden>定員に達したため、キャンセル待ちで受け付けています</p>
+            <p class="status" data-when="closed" hidden>第2回の申し込み受付は終了しました</p>
           </div>
         </div>
 
-        <div class="voices-cta reveal">
-          <a href="../tour1/" class="btn btn-secondary btn-sm">第1回の開催記録を詳しく見る</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section (AEO / GEO & 離脱防止) -->
-    <section id="faq" class="section section--surface">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">06</span>
-            <span class="section-subtitle">FAQ</span>
-          </div>
-          <h2 class="section-title">よくある質問</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <div class="accordion-list reveal">
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a1">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">宗像市とほかのまちで住む場所を迷っている段階でも参加できますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a1">
-              <div class="accordion-inner-text">
-                <p>はい、歓迎します。宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）であれば、他市町と比較検討中の段階でもご参加いただけます。</p>
-              </div>
-            </div>
+        <div class="row-r">
+          <div data-when="closed" hidden>
+            <p class="lead">第2回の受付は、<span class="nb">1月11日（月）17:00</span>に終了しました。お申し込みいただいた方には、<span class="nb">1月12日（火）</span>までに参加の可否をメールでご連絡します。</p>
+            <p class="booking-tel">お申し込み内容の確認・変更は、事務局（<a class="txt-link" href="tel:050-3552-4484"><span class="nb">050-3552-4484</span></a>／<a class="txt-link" href="mailto:info@munakata.keizai.biz">info@munakata.keizai.biz</a>）までご連絡ください。</p>
           </div>
 
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a2">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">参加費は本当に無料ですか？当日かかる費用はありますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a2">
-              <div class="accordion-inner-text">
-                <p>ツアー参加費・いちご狩り体験・旅行傷害保険料は無料です。昼食代のみ別途必要で、大人（中学生以上）1,000円・小学生500円を当日会場で事務局にお支払いいただきます。JR東郷駅までの交通費・駐車料金、道の駅でのお買い物も各自のご負担です。</p>
-              </div>
-            </div>
-          </div>
+          <noscript><p>お申し込みフォームを使うには、ブラウザの JavaScript を有効にしてください。お電話（050-3552-4484）でもご相談いただけます。</p></noscript>
 
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a3">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">未就学児や乳幼児と一緒に参加できますか？食事はどうなりますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a3">
-              <div class="accordion-inner-text">
-                <p>はい、未就学児や乳幼児のお子様もご一緒に参加いただけます（1組最大5名・大人とお子様の合計）。普通のお食事を召し上がれる未就学のお子様は無料で昼食をご用意します。乳幼児など普通のお食事が難しいお子様のお食事（離乳食等）は各自でご準備ください。</p>
-              </div>
-            </div>
-          </div>
+          <form id="bookingForm" data-when="open waitlist" novalidate>
+            <!-- 受付側（GAS）へ送るツアー名。文字を変えると受付シートの表記も変わる -->
+            <input type="hidden" id="tour_course" value="【第2回】2027年1月16日(土) いちご狩りと住まい見学 宗像ライフ体感ツアー">
 
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a4">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">昼食で食物アレルギーに対応してもらえますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a4">
-              <div class="accordion-inner-text">
-                <p>申し訳ありませんが、食進会が用意する昼食は個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方はお食事をお出しできない場合があります（その場合は各自でご準備ください）。昼食をとらない方がいる場合は、下のフォームの「昼食について」欄にご記入ください。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a5">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">雨が降った場合は中止になりますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a5">
-              <div class="accordion-inner-text">
-                <p>雨天決行です。いちご狩りは高設栽培のハウス内で行うため、雨の日でも安心してお楽しみいただけます。荒天などで中止する場合は、前日までにメールでお知らせします。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a6">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">車でJR東郷駅へ行けますか？専用駐車場はありますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a6">
-              <div class="accordion-inner-text">
-                <p>お車でもお越しいただけますが、専用の駐車場はありません。JR東郷駅周辺の有料駐車場をご利用ください（駐車料金は各自のご負担です）。</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="faq-a7">
-              <span class="accordion-title-wrap"><span class="accordion-q-tag" aria-hidden="true">Q</span><span class="accordion-title">申し込んだらすぐ参加確定になりますか？いつ連絡が来ますか？</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="faq-a7">
-              <div class="accordion-inner-text">
-                <p>送信直後に受付確認メールをお送りしますが、その時点では参加確定ではありません。先着順（定員合計20名）で受け付け、申込締切（1月11日(月)17:00）後の<strong>1月12日(火)まで</strong>に参加の可否を事務局からメールでご連絡します。定員に達したあとはキャンセル待ちとして承ります。</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Booking Form Section -->
-    <section id="booking" class="section section--canvas">
-      <div class="container">
-        <div class="booking-card">
-          <div class="booking-header">
-            <span class="section-subtitle">Application</span>
-            <h2>ツアーお申し込み</h2>
-            <div class="booking-availability">
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              <span><span class="phrase">現在まだお申し込みいただけます</span><span class="phrase">（空きあり）</span></span>
-            </div>
-            <p>
-              【第2回】2027年1月16日(土)開催分のお申し込みを受け付けています。申込締切は<strong>1月11日(月)17:00</strong>です。先着順で受け付け、1月12日(火)までに参加の可否をメールでご連絡します（定員後はキャンセル待ち）。
-            </p>
-          </div>
-
-          <form id="bookingForm" class="form-body" novalidate>
-            <h3 class="form-section-title"><span class="form-step-num">01</span>代表者様の情報</h3>
-
-            <!-- Tour Selection -->
-            <div class="form-group">
-              <label for="tour_course" class="form-label">参加希望ツアーの選択<span class="required">必須</span></label>
-              <select id="tour_course" class="form-control" required aria-required="true">
-                <option value="tour_2027_01" selected>【第2回】2027年1月16日(土) いちご狩りと住まい見学 宗像ライフ体感ツアー</option>
-              </select>
-            </div>
-
-            <!-- Name & Age -->
-            <div class="form-group row-2">
-              <div>
-                <label for="name" class="form-label">代表者お名前（漢字）<span class="required">必須</span></label>
-                <input type="text" id="name" class="form-control" placeholder="山田 太郎" autocomplete="name" required aria-required="true">
-              </div>
-              <div>
-                <label for="age" class="form-label">年齢（旅行保険申請に必要）<span class="required">必須</span></label>
-                <input type="number" id="age" class="form-control" placeholder="32" min="1" max="120" inputmode="numeric" required aria-required="true">
-              </div>
-            </div>
-
-            <!-- Email & Phone -->
-            <div class="form-group row-2">
-              <div>
-                <label for="email" class="form-label">メールアドレス<span class="required">必須</span></label>
-                <input type="email" id="email" class="form-control" placeholder="yamada@example.com" autocomplete="email" inputmode="email" required aria-required="true">
-                <p class="form-note">※受付確認メールの送付先です。</p>
-              </div>
-              <div>
-                <label for="phone" class="form-label">当日の連絡先（携帯電話番号）<span class="required">必須</span></label>
-                <input type="tel" id="phone" class="form-control" placeholder="09012345678" autocomplete="tel" inputmode="tel" required aria-required="true">
-                <p class="form-note">※当日の集合・緊急連絡にのみ使用します。</p>
-              </div>
-            </div>
-
-            <!-- Address -->
-            <div class="form-group">
-              <label for="address" class="form-label">現在のご住所<span class="required">必須</span></label>
-              <input type="text" id="address" class="form-control" placeholder="福岡県福岡市中央区天神1-2-3" autocomplete="street-address" required aria-required="true">
-              <p class="form-note">※旅行保険の加入手続きに必要なため、番地までご記入ください。</p>
-            </div>
-
-            <h3 class="form-section-title"><span class="form-step-num">02</span>ご検討状況・参加人数・アクセス</h3>
-
-            <!-- Place status -->
-            <div class="form-group">
-              <label for="place_status" class="form-label">今後のお住まいの検討状況<span class="required">必須</span></label>
-              <select id="place_status" class="form-control" required aria-required="true">
-                <option value="" disabled selected>選択してください</option>
-                <option value="宗像市とほかのまちで迷っている">宗像市とほかのまちで迷っている</option>
-                <option value="宗像市にほぼ決めている">宗像市にほぼ決めている</option>
-                <option value="まだ決めていない">まだ決めていない</option>
-              </select>
-            </div>
-
-            <!-- Considering area & Move timing -->
-            <div class="form-group row-2">
-              <div>
-                <label for="considering_area" class="form-label">お住まいとして検討中のエリア<span class="optional">任意</span></label>
-                <input type="text" id="considering_area" class="form-control" placeholder="例：赤間、日の里、東郷など">
-              </div>
-              <div>
-                <label for="move_timing" class="form-label">お引っ越しの時期の目安<span class="optional">任意</span></label>
-                <select id="move_timing" class="form-control">
-                  <option value="" selected>選択してください</option>
-                  <option value="1年以内">1年以内</option>
-                  <option value="1〜3年以内">1〜3年以内</option>
-                  <option value="3年以上先">3年以上先</option>
-                  <option value="まだ決まっていない">まだ決まっていない</option>
-                </select>
-              </div>
-            </div>
-
-            <!-- Participants & Access Method -->
-            <div class="form-group row-2">
-              <div>
-                <label for="participants" class="form-label">参加される人数（ご本人・お子様含む）<span class="required">必須</span></label>
-                <select id="participants" class="form-control" required aria-required="true">
+            <fieldset class="fm-set">
+              <legend>参加について</legend>
+              <div class="field">
+                <label for="participants">参加人数（ご本人・<span class="nb">お子様を含む）<span class="req">必須</span></span></label>
+                <select id="participants" class="form-control" required aria-required="true" aria-describedby="participants_note">
+                  <option value="" disabled selected>選択してください</option>
                   <option value="1">1名（ご本人のみ）</option>
                   <option value="2">2名</option>
                   <option value="3">3名</option>
                   <option value="4">4名</option>
                   <option value="5">5名</option>
                 </select>
-                <p class="form-note">※1組最大5名。2名以上を選ぶと下に同行者様の入力欄が表示されます。</p>
+                <p class="note" id="participants_note">1組最大5名です。2名以上の場合は、あとで同行者様のお名前と年齢をうかがいます。</p>
               </div>
-              <div>
-                <label for="access_method" class="form-label">JR東郷駅までお越しになる手段<span class="required">必須</span></label>
+              <div class="field">
+                <label for="place_status">今後のお住まいの検討状況<span class="req">必須</span></label>
+                <select id="place_status" class="form-control" required aria-required="true">
+                  <option value="" disabled selected>選択してください</option>
+                  <option value="宗像市とほかのまちで迷っている">宗像市とほかのまちで迷っている</option>
+                  <option value="宗像市にほぼ決めている">宗像市にほぼ決めている</option>
+                  <option value="まだ決めていない">まだ決めていない</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="access_method"><span class="nb">JR東郷駅</span>までお越しになる手段<span class="req">必須</span></label>
                 <select id="access_method" class="form-control" required aria-required="true">
                   <option value="" disabled selected>選択してください</option>
                   <option value="電車（JR）">電車（JR）</option>
@@ -920,24 +509,53 @@
                   <option value="その他">その他</option>
                 </select>
               </div>
-            </div>
+            </fieldset>
 
-            <!-- Companion 2 -->
-            <div id="companion_block_2" class="form-group" style="display: none;">
-              <div class="sub-block">
-                <h4 class="sub-block-title">同行者様（2人目）の情報</h4>
-                <div class="form-group row-2">
-                  <div>
-                    <label for="companion_name" class="form-label">お名前（漢字）<span class="required">必須</span></label>
+            <fieldset class="fm-set">
+              <legend>代表者様について</legend>
+              <div class="fields fields--age">
+                <div class="field">
+                  <label for="name">お名前（漢字）<span class="req">必須</span></label>
+                  <input type="text" id="name" class="form-control" placeholder="山田 太郎" autocomplete="name" required aria-required="true">
+                </div>
+                <div class="field">
+                  <label for="age">年齢<span class="req">必須</span></label>
+                  <input type="number" id="age" class="form-control" placeholder="32" min="1" max="120" inputmode="numeric" required aria-required="true">
+                </div>
+              </div>
+              <div class="field">
+                <label for="email">メールアドレス<span class="req">必須</span></label>
+                <input type="email" id="email" class="form-control" placeholder="yamada@example.com" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="email_note">
+                <p class="note" id="email_note">受付確認メールをお送りします。</p>
+              </div>
+              <div class="field">
+                <label for="phone">当日の連絡先（携帯電話番号）<span class="req">必須</span></label>
+                <input type="tel" id="phone" class="form-control" placeholder="09012345678" autocomplete="tel" inputmode="tel" required aria-required="true" aria-describedby="phone_note">
+                <p class="note" id="phone_note">当日の集合・緊急連絡にのみ使用します。</p>
+              </div>
+              <div class="field">
+                <label for="address">現在のご住所<span class="req">必須</span></label>
+                <input type="text" id="address" class="form-control" placeholder="福岡県福岡市中央区天神1-2-3" autocomplete="street-address" required aria-required="true" aria-describedby="address_note">
+                <p class="note" id="address_note">年齢とご住所は旅行保険の加入手続きに使います。番地までご記入ください。</p>
+              </div>
+            </fieldset>
+
+            <fieldset class="fm-set" id="companions" hidden>
+              <legend>同行者様について</legend>
+              <div class="person" id="companion_block_2" hidden>
+                <h3>2人目</h3>
+                <div class="fields fields--age">
+                  <div class="field">
+                    <label for="companion_name">お名前（漢字）<span class="req">必須</span></label>
                     <input type="text" id="companion_name" class="form-control" placeholder="山田 花子">
                   </div>
-                  <div>
-                    <label for="companion_age" class="form-label">年齢（旅行保険申請に必要）<span class="required">必須</span></label>
+                  <div class="field">
+                    <label for="companion_age">年齢<span class="req">必須</span></label>
                     <input type="number" id="companion_age" class="form-control" placeholder="30" min="0" max="120" inputmode="numeric">
                   </div>
                 </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label for="companion_relationship" class="form-label">代表者様との関係<span class="required">必須</span></label>
+                <div class="field">
+                  <label for="companion_relationship">代表者様との関係<span class="req">必須</span></label>
                   <select id="companion_relationship" class="form-control">
                     <option value="" disabled selected>選択してください</option>
                     <option value="spouse">配偶者・パートナー</option>
@@ -948,24 +566,20 @@
                   </select>
                 </div>
               </div>
-            </div>
-
-            <!-- Companion 3 -->
-            <div id="companion_block_3" class="form-group" style="display: none;">
-              <div class="sub-block">
-                <h4 class="sub-block-title">同行者様（3人目）の情報</h4>
-                <div class="form-group row-2">
-                  <div>
-                    <label for="companion3_name" class="form-label">お名前（漢字）<span class="required">必須</span></label>
+              <div class="person" id="companion_block_3" hidden>
+                <h3>3人目</h3>
+                <div class="fields fields--age">
+                  <div class="field">
+                    <label for="companion3_name">お名前（漢字）<span class="req">必須</span></label>
                     <input type="text" id="companion3_name" class="form-control" placeholder="山田 次郎">
                   </div>
-                  <div>
-                    <label for="companion3_age" class="form-label">年齢（旅行保険申請に必要）<span class="required">必須</span></label>
+                  <div class="field">
+                    <label for="companion3_age">年齢<span class="req">必須</span></label>
                     <input type="number" id="companion3_age" class="form-control" placeholder="3" min="0" max="120" inputmode="numeric">
                   </div>
                 </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label for="companion3_relationship" class="form-label">代表者様との関係<span class="required">必須</span></label>
+                <div class="field">
+                  <label for="companion3_relationship">代表者様との関係<span class="req">必須</span></label>
                   <select id="companion3_relationship" class="form-control">
                     <option value="" disabled selected>選択してください</option>
                     <option value="spouse">配偶者・パートナー</option>
@@ -976,24 +590,20 @@
                   </select>
                 </div>
               </div>
-            </div>
-
-            <!-- Companion 4 -->
-            <div id="companion_block_4" class="form-group" style="display: none;">
-              <div class="sub-block">
-                <h4 class="sub-block-title">同行者様（4人目）の情報</h4>
-                <div class="form-group row-2">
-                  <div>
-                    <label for="companion4_name" class="form-label">お名前（漢字）<span class="required">必須</span></label>
+              <div class="person" id="companion_block_4" hidden>
+                <h3>4人目</h3>
+                <div class="fields fields--age">
+                  <div class="field">
+                    <label for="companion4_name">お名前（漢字）<span class="req">必須</span></label>
                     <input type="text" id="companion4_name" class="form-control" placeholder="山田 三郎">
                   </div>
-                  <div>
-                    <label for="companion4_age" class="form-label">年齢（旅行保険申請に必要）<span class="required">必須</span></label>
+                  <div class="field">
+                    <label for="companion4_age">年齢<span class="req">必須</span></label>
                     <input type="number" id="companion4_age" class="form-control" placeholder="1" min="0" max="120" inputmode="numeric">
                   </div>
                 </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label for="companion4_relationship" class="form-label">代表者様との関係<span class="required">必須</span></label>
+                <div class="field">
+                  <label for="companion4_relationship">代表者様との関係<span class="req">必須</span></label>
                   <select id="companion4_relationship" class="form-control">
                     <option value="" disabled selected>選択してください</option>
                     <option value="spouse">配偶者・パートナー</option>
@@ -1004,24 +614,20 @@
                   </select>
                 </div>
               </div>
-            </div>
-
-            <!-- Companion 5 -->
-            <div id="companion_block_5" class="form-group" style="display: none;">
-              <div class="sub-block">
-                <h4 class="sub-block-title">同行者様（5人目）の情報</h4>
-                <div class="form-group row-2">
-                  <div>
-                    <label for="companion5_name" class="form-label">お名前（漢字）<span class="required">必須</span></label>
+              <div class="person" id="companion_block_5" hidden>
+                <h3>5人目</h3>
+                <div class="fields fields--age">
+                  <div class="field">
+                    <label for="companion5_name">お名前（漢字）<span class="req">必須</span></label>
                     <input type="text" id="companion5_name" class="form-control" placeholder="山田 四郎">
                   </div>
-                  <div>
-                    <label for="companion5_age" class="form-label">年齢（旅行保険申請に必要）<span class="required">必須</span></label>
+                  <div class="field">
+                    <label for="companion5_age">年齢<span class="req">必須</span></label>
                     <input type="number" id="companion5_age" class="form-control" placeholder="0" min="0" max="120" inputmode="numeric">
                   </div>
                 </div>
-                <div class="form-group" style="margin-bottom: 0;">
-                  <label for="companion5_relationship" class="form-label">代表者様との関係<span class="required">必須</span></label>
+                <div class="field">
+                  <label for="companion5_relationship">代表者様との関係<span class="req">必須</span></label>
                   <select id="companion5_relationship" class="form-control">
                     <option value="" disabled selected>選択してください</option>
                     <option value="spouse">配偶者・パートナー</option>
@@ -1032,267 +638,187 @@
                   </select>
                 </div>
               </div>
-            </div>
+            </fieldset>
 
-            <h3 class="form-section-title"><span class="form-step-num">03</span>昼食・アンケート・ご質問</h3>
-
-            <!-- Lunch note -->
-            <div class="form-group">
-              <label for="lunch_note" class="form-label">昼食について<span class="optional">任意</span></label>
-              <p class="form-note" style="margin-top: 0; margin-bottom: 8px;">食進会の昼食をとらない方（乳幼児で離乳食などを持参される方など）がいれば、お名前とあわせてご記入ください。<br>※昼食は、個別の食物アレルギーへの対応ができません。</p>
-              <textarea id="lunch_note" class="form-control" placeholder="例：下の子（1歳）は持参したものを食べます" style="min-height: 92px;"></textarea>
-            </div>
-
-            <!-- How found -->
-            <div class="form-group">
-              <span class="form-label" id="how_found_label">このツアーを何で知りましたか<span class="optional">任意・複数可</span></span>
-              <div class="form-checkbox-group form-checkbox-group--grid" role="group" aria-labelledby="how_found_label" id="how_found_group">
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="宗像市公式サイト"><span>宗像市公式サイト</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="市のSNS"><span>市のSNS</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="チラシ"><span>チラシ</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="道の駅むなかた"><span>道の駅むなかた</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="宗像経済新聞"><span>宗像経済新聞</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="知人の紹介"><span>知人の紹介</span></label></div>
-                <div class="checkbox-item"><label class="checkbox-label"><input type="checkbox" name="how_found" value="その他"><span>その他</span></label></div>
-              </div>
-            </div>
-
-            <!-- Inquiry -->
-            <div class="form-group">
-              <label for="inquiry" class="form-label">ご質問・ご要望・宗像の暮らしで気になること<span class="optional">任意</span></label>
-              <textarea id="inquiry" class="form-control" placeholder="ツアーで特に確認したいこと（保育園、買い物、通勤手段、住まい探しなど）があればご記入ください。"></textarea>
-            </div>
-
-            <h3 class="form-section-title"><span class="form-step-num">04</span>規約・個人情報保護方針の確認</h3>
-
-            <!-- Rules & Single Agreement (11/24 市の依頼準拠) -->
-            <div class="form-group">
-              <span class="form-label">ルールと同意事項への確認<span class="required">必須</span></span>
-
-              <div class="form-agreement-box" tabindex="0" aria-label="暮らし体感ツアー（第2回）規約">
-                <p class="form-agreement-title">【暮らし体感ツアー（第2回）規約】</p>
-                <p>1. 本ツアーは、宗像市外にお住まいで、今後の住まいとして宗像市を検討しているご家庭を対象としています。観光目的等の参加はご遠慮ください。</p>
-                <p>2. 参加費は無料です（いちご狩りを含みます）。昼食は宗像市食生活改善推進会（食進会）が用意します（会場：赤間地区コミュニティ・センター）。昼食代は大人（中学生以上）1,000円・小学生500円で、当日会場で事務局にお支払いいただきます。未就学のお子様は、普通のお食事を召し上がれる場合は無料でご用意します。乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。集合場所までの交通費・駐車料金、道の駅でのお買い物は各自のご負担です。</p>
-                <p>3. 万が一の事故に備えた保険の適用（保険料は主催者負担）に同意いただきます。</p>
-                <p>4. ツアー中に撮影した写真・ビデオ映像・音声等を、印刷物（市の広報、新聞など）、テレビ等の既存のメディアおよびインターネットを使った情報発信のために、宗像市や運営事業者が掲載または使用することがあります。掲載にあたりましては、個人情報の取扱いに十分配慮いたします（顔と名前が一致しないように配慮するなど）。ご提供いただいた個人情報は、厳重に管理し、事業目的の範囲内で適正に取扱い、それ以外には利用しません。</p>
-                <p>5. 訪問先のお住まいの写真や場所を、SNS等に掲載しないでください。</p>
-                <p>6. 昼食は、個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</p>
-                <p>7. お申し込みは先着順で受け付け、定員に達したあとはキャンセル待ちとなります。参加の可否は1月12日(火)までにメールでご連絡します。お申し込みが2組に満たない場合は中止とし、同じく1月12日(火)までにご連絡します。</p>
-                <p>8. 参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします。</p>
+            <fieldset class="fm-set">
+              <legend>昼食について</legend>
+              <div class="field">
+                <label for="lunch_note">食進会の昼食をとらない方<span class="opt">任意</span></label>
+                <textarea id="lunch_note" class="form-control" placeholder="例：下の子（1歳）は持参したものを食べます" aria-describedby="lunch_note_note"></textarea>
+                <p class="note" id="lunch_note_note">離乳食などを持参される方がいれば、お名前とあわせてご記入ください。昼食は、個別の食物アレルギーへの対応ができません。</p>
               </div>
 
-              <div class="form-checkbox-group">
-                <div class="checkbox-item">
-                  <label class="checkbox-label checkbox-label--agree">
-                    <input type="checkbox" id="privacy_agree" data-includes-partner required aria-required="true">
-                    <span>上記の規約と、このページ下部の「<a href="#privacy" class="inline-link">個人情報保護方針</a>」の内容を確認し、すべてに同意します。</span>
-                  </label>
+              <details class="more">
+                <summary>ご質問・ご要望・アンケート<span class="opt">任意・4問</span></summary>
+                <div class="more-body">
+                  <div class="field">
+                    <label for="inquiry">ご質問・ご要望・宗像の暮らしで<span class="nb">気になること</span></label>
+                    <textarea id="inquiry" class="form-control" placeholder="保育園、買い物、通勤手段、住まい探しなど、特に確認したいことがあればご記入ください。"></textarea>
+                  </div>
+                  <div class="field">
+                    <label for="considering_area">お住まいとして検討中のエリア</label>
+                    <input type="text" id="considering_area" class="form-control" placeholder="例：赤間、日の里、東郷など">
+                  </div>
+                  <div class="field">
+                    <label for="move_timing">お引っ越しの時期の目安</label>
+                    <select id="move_timing" class="form-control">
+                      <option value="" selected>選択してください</option>
+                      <option value="1年以内">1年以内</option>
+                      <option value="1〜3年以内">1〜3年以内</option>
+                      <option value="3年以上先">3年以上先</option>
+                      <option value="まだ決まっていない">まだ決まっていない</option>
+                    </select>
+                  </div>
+                  <div class="field" role="group" aria-labelledby="how_found_label">
+                    <span class="label" id="how_found_label">このツアーを何で知りましたか（複数可）</span>
+                    <div class="checks">
+                      <label class="check"><input type="checkbox" name="how_found" value="宗像市公式サイト"><span>宗像市公式サイト</span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="市のSNS"><span>市のSNS</span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="チラシ"><span>チラシ</span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="道の駅むなかた"><span><span class="nb">道の駅むなかた</span></span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="宗像経済新聞"><span>宗像経済新聞</span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="知人の紹介"><span>知人の紹介</span></label>
+                      <label class="check"><input type="checkbox" name="how_found" value="その他"><span>その他</span></label>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </div>
+              </details>
+            </fieldset>
 
-            <div class="form-submit-container">
+            <fieldset class="fm-set">
+              <legend>規約と同意</legend>
+              <p class="label" style="margin-top:22px">【暮らし体感バスツアー（第2回）規約】</p>
+              <ol class="rules">
+                <li>本ツアーは、宗像市外にお住まいで、今後の住まいとして宗像市を検討しているご家庭を対象と<wbr>しています。観光目的等の参加はご遠慮ください。</li>
+                <li>参加費は無料です（いちご狩りを含みます）。昼食は宗像市<wbr>食生活改善推進会（食進会）が用意します（会場：赤間地区<wbr>コミュニティ・センター）。昼食代は大人（中学生以上）1,000円・小学生500円で、当日会場で事務局にお支払いいただきます。未就学のお子様は、普通のお食事を召し上がれる場合は無料でご用意します。乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。集合場所までの交通費・駐車料金、<span class="nb">道の駅</span>でのお買い物は各自のご負担です。</li>
+                <li>万が一の事故に備えた保険の適用（保険料は主催者負担）に同意いただきます。</li>
+                <li>ツアー中に撮影した写真・ビデオ映像・音声等を、印刷物（市の広報、新聞など）、テレビ等の既存のメディアおよびインターネットを使った情報発信のために、宗像市や運営事業者が掲載または使用することがあります。<span class="nb">掲載にあたりましては</span>、個人情報の取扱いに十分配慮いたします（顔と名前が一致しないように配慮するなど）。ご提供いただいた個人情報は、厳重に管理し、事業目的の範囲内で適正に取扱い、それ以外には利用しません。</li>
+                <li>訪問先のお住まいの写真や場所を、SNS等に掲載しないでください。</li>
+                <li>昼食は、個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</li>
+                <li>お申し込みは先着順で受け付け、定員に達したあとはキャンセル待ちと<wbr>なります。参加の可否は<span class="nb">1月12日（火）</span>までにメールでご連絡します。お申し込みが2組に満たない場合は中止とし、同じく<span class="nb">1月12日（火）</span>までにご連絡します。</li>
+                <li>参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします。</li>
+              </ol>
+              <div class="field">
+                <label class="check check--agree">
+                  <input type="checkbox" id="privacy_agree" data-includes-partner required aria-required="true">
+                  <span>上記の規約と、このページ下部の<span class="nb">「<a class="txt-link" href="#privacy">個人情報保護方針</a>」</span>の内容を確認し、すべてに<span class="nb">同意します。<span class="req">必須</span></span></span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="submit">
               <div id="formErrorSummary" class="form-error-summary" role="alert" aria-live="polite" tabindex="-1"></div>
-              <button type="submit" class="btn btn-primary btn-submit">ツアーに申し込む</button>
-              <p class="form-submit-note">
-                送信後、ご入力のメールアドレス宛に受付確認メールをお送りします。<br>
-                参加の可否は、1月12日(火)までに事務局からメールでご連絡します。
-              </p>
+              <!-- app.js が読み込めた時だけ押せるようにする（押しても届かない事故を防ぐ） -->
+              <button type="submit" class="btn btn-submit" disabled>ツアーに申し込む</button>
+              <p class="note">送信後、ご入力のメールアドレス宛に受付確認メールをお送りします。参加の可否は、<span class="nb">1月12日（火）</span>までに事務局からメールでご連絡します。</p>
+              <p class="note">うまく送信できない場合は、事務局（<a class="txt-link nb" href="tel:050-3552-4484"><span class="nb">050-3552-4484</span></a>）へご連絡ください。</p>
             </div>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- Terms & Policies Section (Accessible Accordions) -->
-    <section id="terms" class="section section--surface section--compact">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">07</span>
-            <span class="section-subtitle">Terms &amp; Policy</span>
-          </div>
-          <h2 class="section-title">注意事項・個人情報保護方針</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <div class="accordion-list reveal" data-single-open="false">
-          <div class="accordion-item" id="notice">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c1">
-              <span class="accordion-title-wrap"><span class="accordion-title">ツアーご参加にあたっての注意事項</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="terms-c1">
-              <div class="accordion-inner-text">
-                <ul>
-                  <li>天候、自然災害、その他の事情により当日の行程や施設見学ルートが一部変更、または中止となる場合がございます。予めご了承ください。</li>
-                  <li>お申し込み状況によっては、より多くの方にご参加いただくため、開催日を改めて調整（延期）させていただく場合がございます。その場合は、お申し込みいただいた方へ個別にご連絡いたします。</li>
-                  <li>お申し込みは先着順で受け付け、参加の可否は1月12日(火)までに事務局からメールでご連絡します。定員（合計20名）に達したあとのお申し込みは、キャンセル待ちとして承ります（空きが出た場合に、受付順にご連絡します）。</li>
-                  <li>お申し込みが2組に満たない場合は中止とし、1月12日(火)までにメールでご連絡します。</li>
-                  <li>ツアー中に撮影した写真・映像は、市の広報等に使用することがあります（個人情報の取扱いに配慮します）。</li>
-                  <li>訪問先のお住まいの写真や場所を、SNS等に掲載しないでください。</li>
-                  <li>参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします。</li>
-                  <li>昼食は宗像市食生活改善推進会（食進会）が用意します。会場は赤間地区コミュニティ・センターです。昼食代は大人（中学生以上）1,000円・小学生500円で、当日会場で事務局にお支払いください。未就学のお子様は、普通のお食事を召し上がれる場合は無料でご用意します。乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。</li>
-                  <li>専用の駐車場はありません。お車でお越しの方は、JR東郷駅周辺の有料駐車場をご利用ください（駐車料金は各自のご負担です）。</li>
-                  <li>昼食は、個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</li>
-                  <li>健康上のご配慮が必要な方は、お申し込み時の「ご質問・ご要望」欄にてお知らせください。</li>
-                  <li>本ツアーには、主催である宗像市役所職員および、運営・保険手配担当の株式会社Comunionスタッフが添乗・同行いたします。</li>
-                  <li>観光目的のみと判断されるご参加は、他の参加希望の方々の枠確保のため、事前または当日にお断りする可能性がございます。</li>
-                </ul>
-              </div>
+    <!-- 注意事項・個人情報保護方針 -->
+    <section class="row" id="terms">
+      <div class="row-l"><h2>注意事項・<br class="pc">個人情報保護方針</h2></div>
+      <div class="row-r">
+        <div class="fold">
+          <details id="notice">
+            <summary>ツアーご参加にあたっての注意事項</summary>
+            <div class="fold-body">
+              <ul>
+                <li>天候、自然災害、その他の事情により当日の行程や施設見学ルートが一部変更、または中止となる場合がございます。予めご了承ください。</li>
+                <li>お申し込み状況によっては、より多くの方にご参加いただくため、開催日を改めて調整（延期）させていただく場合がございます。その場合は、お申し込みいただいた方へ個別にご連絡いたします。</li>
+                <li>お申し込みは先着順で受け付け、参加の可否は<span class="nb">1月12日（火）</span>までに事務局からメールでご連絡します。定員（合計20名）に達したあとのお申し込みは、キャンセル待ちとして承ります（空きが出た場合に、受付順にご連絡します）。</li>
+                <li>お申し込みが2組に満たない場合は中止とし、<span class="nb">1月12日（火）</span>までにメールでご連絡します。</li>
+                <li>ツアー中に撮影した写真・映像は、市の広報等に使用することがあります（個人情報の取扱いに配慮します）。</li>
+                <li>訪問先のお住まいの写真や場所を、SNS等に掲載しないでください。</li>
+                <li>参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします。</li>
+                <li>昼食は宗像市<wbr>食生活改善推進会（食進会）が用意します。会場は赤間地区<wbr>コミュニティ・センターです。昼食代は大人（中学生以上）1,000円・小学生500円で、当日会場で事務局にお支払いください。未就学のお子様は、普通のお食事を召し上がれる場合は無料でご用意します。乳幼児など、普通のお食事が難しいお子様のお食事は各自でご準備ください。</li>
+                <li>専用の駐車場はありません。お車でお越しの方は、<span class="nb">JR東郷駅</span>周辺の有料駐車場をご利用ください（駐車料金は各自のご負担です）。</li>
+                <li>昼食は、個別の食物アレルギーへの対応ができません。アレルギーをお持ちの方は、お食事をお出しできない場合があります（その場合は各自でご準備ください）。</li>
+                <li>健康上のご配慮が必要な方は、お申し込み時の「ご質問・ご要望」欄にてお知らせください。</li>
+                <li>本ツアーには、主催である宗像市役所職員および、運営・保険手配担当の<span class="nb">株式会社Comunion</span><wbr>スタッフが添乗・同行いたします。</li>
+                <li>観光目的のみと判断されるご参加は、他の参加希望の方々の枠確保のため、事前または当日にお断りする可能性がございます。</li>
+              </ul>
             </div>
-          </div>
-
-          <div class="accordion-item" id="insurance">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c2">
-              <span class="accordion-title-wrap"><span class="accordion-title">旅行契約・レクリエーション保険について</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="terms-c2">
-              <div class="accordion-inner-text">
-                <h3>【お申し込みと契約の成立】</h3>
-                <p>本特設フォームによるお申し込み完了時点では、参加は確定いたしません。お申し込み内容を確認（先着順）のうえ、事務局（株式会社Comunion）からのメールにて「参加確定通知」を送信した時点をもって、旅行予約契約が成立するものとします。</p>
-
-                <h3>【傷害保険について】</h3>
-                <p>本ツアー参加者の皆様の安全のため、事務局にて「レクリエーション傷害保険」に加入いたします。保険料は主催者が負担します。保険適用の手続きのためにフォームよりご提供いただく年齢・ご住所等の情報は、保険会社（委託先）への提供以外には一切使用いたしません。</p>
-              </div>
+          </details>
+          <details id="insurance">
+            <summary>旅行契約・レクリエーション<span class="nb">保険について</span></summary>
+            <div class="fold-body">
+              <h3>【お申し込みと契約の成立】</h3>
+              <p>本特設フォームによるお申し込み<wbr>完了時点では、参加は確定いたしません。お申し込み内容を確認（先着順）のうえ、事務局（<span class="nb">株式会社Comunion</span>）からのメールにて「<span class="nb">参加確定通知」を</span>送信した時点をもって、旅行予約契約が成立するものとします。</p>
+              <h3>【傷害<span class="nb">保険について</span>】</h3>
+              <p>本ツアー参加者の皆様の安全のため、事務局にて「レクリエーション<span class="nb">傷害保険」に</span>加入いたします。保険料は主催者が負担します。保険適用の手続きのためにフォームよりご提供いただく年齢・ご住所等の情報は、保険会社（委託先）への提供以外には一切使用いたしません。</p>
             </div>
-          </div>
-
-          <div class="accordion-item" id="privacy">
-            <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c3">
-              <span class="accordion-title-wrap"><span class="accordion-title">個人情報保護方針</span></span>
-              <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
-            </button>
-            <div class="accordion-content" id="terms-c3">
-              <div class="accordion-inner-text">
-                <h3>【個人情報の取扱いについて】</h3>
-                <p>主催の福岡県宗像市および、運営業務受託者である株式会社Comunion（以下「当事務局」）は、お申し込みにあたってご提供いただいた個人情報（氏名、年齢、メールアドレス、電話番号、住所、家族構成等）を、以下の範囲で適切に取り扱います。</p>
-
-                <h4>1. 個人情報の利用目的</h4>
-                <p>提供された個人情報は、本ツアーの参加確認、緊急時の連絡、傷害保険加入手続き、ツアー後の移住状況アンケート（計3回）の実施、参加が決まった方のお名前と世帯人数のハウスメーカー等へのお知らせ（2.のとおり）、および宗像市における移住定住促進施策の分析・ダイレクトメールの送付にのみ利用させていただきます。</p>
-
-                <h4>2. 第三者への開示・提供</h4>
-                <p>当事務局は、参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします（お申し込みの際に同意をいただきます）。このほか、レクリエーション保険契約の締結のために必要な範囲内で保険会社へ提供する場合、および法令に基づく開示要請があった場合を除き、個人情報をお客様の同意を得ることなく第三者へ開示・提供することはありません。</p>
-              </div>
+          </details>
+          <details id="privacy">
+            <summary>個人情報保護方針</summary>
+            <div class="fold-body">
+              <h3>【個人情報の取扱いについて】</h3>
+              <p>主催の福岡県宗像市および、運営業務受託者である<span class="nb">株式会社Comunion</span>（以下「当事務局」）は、お申し込みにあたってご提供いただいた個人情報（氏名、年齢、メールアドレス、電話番号、住所、家族構成等）を、以下の範囲で適切に取り扱います。</p>
+              <h3>1. 個人情報の利用目的</h3>
+              <p>提供された個人情報は、本ツアーの参加確認、緊急時の連絡、傷害保険<wbr>加入手続き、ツアー後の移住状況アンケート（計3回）の実施、参加が決まった方のお名前と世帯人数のハウスメーカー等へのお知らせ<span class="nb">（2.のとおり）、</span>および宗像市における移住定住促進施策の分析・ダイレクトメールの送付にのみ利用させていただきます。</p>
+              <h3>2. 第三者への開示・提供</h3>
+              <p>当事務局は、参加が決まった方のお名前と世帯人数を、今回のツアーにご協力いただくハウスメーカー等にお知らせします（お申し込みの際に同意をいただきます）。このほか、レクリエーション保険契約の締結のために必要な範囲内で保険会社へ提供する場合、および法令に基づく開示要請があった場合を除き、個人情報をお客様の同意を得ることなく第三者へ開示・提供することはありません。</p>
             </div>
-          </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- お試し居住の案内（申込フォームの下へ移動し、申込直前の外部離脱を防止） -->
-    <section class="section section--warm section--compact">
-      <div class="container">
-        <div class="trial-card reveal">
-          <div>
-            <span class="trial-kicker">Trial Residence</span>
-            <h2 class="trial-title"><span class="phrase">もっと宗像の暮らしを</span><span class="phrase">知りたい方へ</span></h2>
-            <p class="trial-text">
-              市内の一軒家に2泊3日〜4泊5日滞在できる「お試し居住体験プログラム」もあります。宿泊費から1泊10,000円を宗像市が補助します（市内ホテルをご利用の場合は補助の対象外です）。
-            </p>
-          </div>
-          <div>
-            <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              お試し居住について見る
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
+    <!-- お試し居住の案内 -->
+    <section class="row row--last" id="trial">
+      <div class="row-l">
+        <h2>もっと宗像の暮らしを<br class="pc">知りたい方へ</h2>
+      </div>
+      <div class="row-r">
+        <p class="lead">市内の一軒家に2泊3日〜4泊5日滞在できる<span class="nb">「お試し居住体験プログラム」も</span><wbr>あります。宿泊費から1泊10,000円を宗像市が補助します（市内ホテルをご利用の場合は補助の対象外です）。</p>
+        <a class="link" href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer">お試し居住について見る</a>
       </div>
     </section>
   </main>
 
-  <!-- Success Modal -->
-  <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle">
-    <div class="modal-content">
-      <div class="modal-success-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" class="icon"><polyline points="20 6 9 17 4 12"/></svg>
+  <!-- 申し込みが届いたときの画面 -->
+  <dialog class="done" id="successModal" aria-labelledby="successModalTitle">
+    <h2 id="successModalTitle">お申し込みを受け付けました</h2>
+    <p>お申し込みいただき誠に<span class="nb">ありがとうございます。</span>折り返し、ご入力いただいたメールアドレス宛に受付確認メールをお送りいたします。</p>
+    <p>参加の可否は、<span class="nb">1月12日（火）</span>までに事務局からメールでご連絡します。</p>
+    <p class="note">数日経ってもメールが届かない場合は、恐れ入りますが事務局（<span class="nb">050-3552-4484</span>／info@munakata.keizai.biz）までご連絡ください。</p>
+    <button type="button" class="btn" id="modalCloseBtn">閉じる</button>
+  </dialog>
+
+  <footer class="ft" id="contact">
+    <div class="row">
+      <div class="row-l">
+        <h2>お問い合わせ</h2>
+        <p>宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した<span class="nb">「ちょうどいい田舎」です。</span>皆さまのご参加をお待ちしております。</p>
       </div>
-      <h2 class="modal-title" id="successModalTitle">お申し込みを受け付けました</h2>
-      <p class="modal-desc">
-        お申し込みいただき誠にありがとうございます。<br>
-        折り返し、ご入力いただいたメールアドレス宛に受付確認メールをお送りいたします。<br>
-        参加の可否は、1月12日(火)までに事務局からメールでご連絡します。<br>
-        数日経ってもメールが届かない場合は、恐れ入りますがお問い合わせ窓口までご連絡ください。
-      </p>
-      <button type="button" class="btn btn-primary modal-close-btn" id="modalCloseBtn">閉じる</button>
+      <div class="row-r">
+        <div class="ft-who">
+          <h3><span>お申し込み窓口・実施事業者</span><span class="nb">株式会社Comunion</span></h3>
+          <a class="ft-tel" href="tel:050-3552-4484"><span class="nb">050-3552-4484</span></a><br>
+          <a class="ft-mail" href="mailto:info@munakata.keizai.biz">info@munakata.keizai.biz</a>
+        </div>
+        <div class="ft-who">
+          <h3><span>主催</span>宗像市 経営企画課</h3>
+          <a class="ft-tel" href="tel:0940-36-1284"><span class="nb">0940-36-1284</span></a>
+          <p>〒811-3492 福岡県宗像市東郷一丁目1番1号</p>
+        </div>
+        <ul class="ft-links">
+          <li><a href="https://www.city.munakata.lg.jp/" target="_blank" rel="noopener noreferrer">宗像市 公式サイト</a></li>
+          <li><a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer">宗像市 移住・定住ポータルサイト「ムナカタに住む。」</a></li>
+          <li><a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer">お試し居住体験プログラム</a></li>
+          <li><a href="#privacy">個人情報保護方針</a></li>
+        </ul>
+      </div>
     </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="footer" id="contact">
-    <div class="container">
-      <div class="footer-top">
-        <div>
-          <div class="footer-logo">
-            <span class="logo-mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" class="icon"><path d="M5 17H4a1 1 0 0 1-1-1V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v9a1 1 0 0 1-1 1h-1"/><path d="M3 11h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M9.5 17.5h5"/></svg>
-            </span>
-            <span class="footer-logo-name">宗像市暮らし体感バスツアー</span>
-          </div>
-          <p class="footer-desc">
-            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加をお待ちしております。
-          </p>
-          <p class="footer-updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">お問い合わせ窓口</h2>
-          <div class="footer-contact-list">
-            <div class="footer-contact-item">
-              <span class="footer-contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
-              </span>
-              <div>
-                <span class="footer-contact-role">主催</span>
-                宗像市 経営企画課<br>
-                〒811-3492 福岡県宗像市東郷一丁目1番1号<br>
-                TEL <a href="tel:0940-36-1284">0940-36-1284</a>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="footer-contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </span>
-              <div>
-                <span class="footer-contact-role">実施事業者／お申し込み窓口</span>
-                株式会社Comunion<br>
-                TEL <a href="tel:050-3552-4484">050-3552-4484</a><br>
-                <a href="mailto:info@munakata.keizai.biz">info@munakata.keizai.biz</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">関連リンク</h2>
-          <div class="footer-links-list">
-            <a href="https://www.city.munakata.lg.jp/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 公式サイト</span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-            <a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 移住・定住ポータルサイト<wbr><span class="phrase">「ムナカタに住む。」</span></span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-            <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>お試し居住体験プログラム</span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Munakata City &amp; 株式会社Comunion. All rights reserved.</p>
-        <div>
-          <a href="#privacy">個人情報保護方針</a>
-        </div>
-      </div>
+    <div class="ft-end">
+      <p>最終更新：<time datetime="2026-12-26"><span class="nb">2026年12月26日</span></time></p>
+      <p>&copy; 2026 Munakata City &amp; <span class="nb">株式会社Comunion</span>. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="../app.js?v=2.1.0" defer></script>
+  <script src="../app.js?v=3.0.0" defer></script>
 </body>
 </html>

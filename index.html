@@ -137,385 +137,166 @@
   <!-- Favicon & Theme -->
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#14364B">
+  <meta name="theme-color" content="#FFFFFF">
 
-  <!-- Performance: Responsive Hero Preload & Non-blocking Fonts -->
-  <link rel="preload" as="image" href="assets/hero_panorama_sp.webp" media="(max-width: 768px)" fetchpriority="high">
-  <link rel="preload" as="image" href="assets/hero_panorama.webp" media="(min-width: 769px)" fetchpriority="high">
+  <!-- 1画面目の写真を先に読む -->
+  <link rel="preload" as="image" href="assets/hero_panorama_sp.webp" media="(max-width: 700px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero_panorama.webp" media="(min-width: 701px)" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400..800&display=swap"></noscript>
 
-  <link rel="stylesheet" href="style.css?v=2.1.0">
+  <link rel="stylesheet" href="style.css?v=3.0.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">本文へスキップ</a>
 
-  <!-- Header -->
-  <header class="header">
-    <div class="container header-container">
-      <a href="#" class="header-logo">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" class="icon"><path d="M5 17H4a1 1 0 0 1-1-1V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v9a1 1 0 0 1-1 1h-1"/><path d="M3 11h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M9.5 17.5h5"/></svg>
-        </span>
-        <span class="logo-text">
-          <span class="logo-main">宗像市<wbr>暮らし体感<wbr>バスツアー</span>
-          <span class="logo-sub">Munakata Life Bus Tour</span>
-        </span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="メインナビゲーション">
-        <ul class="nav-list">
-          <li><a href="#tours" class="nav-link">開催一覧</a></li>
-          <li><a href="#about" class="nav-link">事業の概要</a></li>
-          <li><a href="#trial" class="nav-link">お試し居住</a></li>
-          <li><a href="#contact" class="nav-link">お問い合わせ</a></li>
-        </ul>
-        <div class="nav-mobile-cta">
-          <p class="nav-mobile-cta-note">第2回 2027年1月16日(土) 開催<br>申込締切：<strong>1月11日(月)17:00</strong>（空きあり）</p>
-          <a href="tour2/#booking" class="btn btn-primary btn-sm">第2回に申し込む</a>
-        </div>
-      </nav>
-
-      <a href="tour2/#booking" class="header-cta"><span class="header-cta-long">第2回に</span>申し込む</a>
-
-      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-    <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="hd">
+    <a href="./" class="hd-name">宗像市<br class="sp">暮らし体感バスツアー</a>
+    <nav class="nav" id="nav" aria-label="メインナビゲーション">
+      <ul>
+        <li><a href="#tours">開催一覧</a></li>
+        <li><a href="#about">事業の概要</a></li>
+        <li><a href="#trial">お試し居住</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <a href="tour2/#booking" class="hd-apply" data-when="open waitlist"><span class="pc">第2回に</span>申し込む</a>
+    <button type="button" class="burger" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <div class="hero-meta-row">
-              <span class="hero-kicker">福岡県宗像市 公式体験ツアー</span>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span class="status-pill-text">第2回 受付中（空きあり）</span></span>
+    <!-- 1画面目 -->
+    <section>
+      <div class="wide-photo">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/hero_panorama_sp.webp" width="720" height="960">
+          <img src="assets/hero_panorama.webp" alt="福岡県宗像市の街並みと山並み（東郷・赤間エリアの空撮）" width="1800" height="900" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
+      <div class="intro">
+        <h1>新しい暮らしの舞台を、<br class="sp">探しに行こう。</h1>
+        <div class="intro-row">
+          <p class="lead">海と山に囲まれた福岡県宗像市。実際の街の様子や子育て環境、先輩移住者のリアルな声を現地で体感する1日ツアーです。</p>
+          <div>
+            <dl class="facts">
+              <div><dt>次回</dt><dd><span class="nb gap">第2回</span> <span class="nb">2027年1月16日（土）</span></dd></div>
+              <div><dt>参加費</dt><dd>無料<span class="nb">（旅行保険は市の負担）</span></dd></div>
+              <div><dt>申込締切</dt><dd><span class="nb gap">1月11日（月）17:00</span> <span class="nb">先着20名</span></dd></div>
+            </dl>
+            <p class="status" data-when="open">まだお申し込みいただけます（空きあり）</p>
+            <p class="status" data-when="waitlist" hidden>定員に達したため、キャンセル待ちで受け付けています</p>
+            <p class="status" data-when="closed" hidden>第2回の申し込み受付は終了しました</p>
+            <div class="go">
+              <a class="btn" href="tour2/" data-when="open waitlist">第2回の内容・お申し込み</a>
+              <a class="btn" href="tour2/" data-when="closed" hidden>第2回の内容を見る</a>
             </div>
-            <h1 class="hero-title">
-              <span class="phrase">新しい暮らしの舞台を、</span><span class="phrase">探しに行こう。</span>
-            </h1>
-            <p class="hero-desc">
-              海と山に囲まれた福岡県宗像市。実際の街の様子や子育て環境、先輩移住者の<span class="phrase">リアルな声</span>を現地で体感する1日ツアーです。
-            </p>
-
-            <ul class="hero-facts">
-              <li class="hero-fact">
-                <span class="hero-fact-label">次回開催</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/16(土)</span>
-                  <span class="hero-fact-note">2026年度 年3回開催</span>
-                </div>
-              </li>
-              <li class="hero-fact">
-                <span class="hero-fact-label">参加費</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value">無料</span>
-                  <span class="hero-fact-note">旅行保険は市負担</span>
-                </div>
-              </li>
-              <li class="hero-fact hero-fact--deadline">
-                <span class="hero-fact-label">申込締切</span>
-                <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/11 17:00</span>
-                  <span class="hero-fact-note">定員20名・先着順</span>
-                </div>
-              </li>
-            </ul>
-
-            <div class="hero-actions">
-              <a href="tour2/" class="btn btn-primary">
-                第2回の詳細・お申し込み
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
-              <a href="#tours" class="btn btn-secondary">開催一覧を見る</a>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="hero-photo-frame">
-              <picture>
-                <source media="(max-width: 768px)" srcset="assets/hero_panorama_sp.webp" width="720" height="960">
-                <img src="assets/hero_panorama.webp" alt="福岡県宗像市の街並みと豊かな自然（東郷・赤間エリアの空撮）" width="1800" height="900" fetchpriority="high" decoding="async">
-              </picture>
-              <span class="hero-photo-caption">福岡県宗像市・街並みと自然</span>
-            </div>
-            <figure class="hero-photo-inset">
-              <img src="assets/tour2_ichigo.webp" alt="第2回で訪れる宗像いちごファームの高設栽培のいちご" width="1200" height="675" decoding="async">
-              <figcaption>第2回：宗像いちごファーム</figcaption>
-            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 第2回の告知帯（視線重複を抑えた1行ステータスバー） -->
-    <section class="announce-band" aria-label="第2回の参加者募集">
-      <div class="container announce-inner">
-        <div class="announce-copy">
-          <span class="announce-badge">
-            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            まだお申し込みいただけます（空きあり）
-          </span>
-          <p class="announce-text">
-            <span class="phrase">第2回 2027年1月16日(土)</span><span class="announce-sep" aria-hidden="true">｜</span><span class="phrase">申込締切 1月11日(月)17:00</span>
-          </p>
+    <!-- 開催一覧 -->
+    <section id="tours">
+      <div class="row"><div class="row-l"><h2>開催一覧</h2></div></div>
+
+      <article class="tour tour--next">
+        <div class="tour-text">
+          <p class="tour-no">第2回<span class="now" data-when="open">申込受付中（空きあり）</span><span class="now" data-when="waitlist" hidden>キャンセル待ちで受付中</span><span data-when="closed" hidden>受付終了</span></p>
+          <p class="date"><small>2027年</small><b>1</b>月<b>16</b>日（土）</p>
+          <h3><span class="nb">いちご狩りと住まい見学</span> <span class="nb">宗像ライフ体感ツアー</span></h3>
+          <p>宗像に家を建てたご家族のお宅を訪ね、先輩移住者と宗像の食材を使ったお昼ごはん。午後は、宮崎県から移住して農業を始めた2人が営む「<span class="nb">宗像いちごファーム</span>」でいちご狩りを楽しみます。</p>
+          <a class="link" href="tour2/">第2回の1日の流れを見る</a>
         </div>
-        <a href="tour2/#booking" class="announce-link">
-          申込フォームへ
-          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
+        <div class="tour-photo"><img src="assets/tour2_ichigo.webp" alt="宗像いちごファームで赤く実るいちご" width="1200" height="675" loading="lazy" decoding="async"></div>
+      </article>
+
+      <article class="tour">
+        <div class="tour-text">
+          <p class="tour-no">第3回<span>準備中</span></p>
+          <p class="date"><small>2027年</small><b>2</b>月<b>20</b>日（土）</p>
+          <h3>宗像ライフ体感ツアー</h3>
+          <p>2026年度の第3回ツアーは現在企画を準備中です。行程や申込受付の開始時期が決まり次第、この特設サイトでお知らせします。</p>
+          <p class="note">写真は宗像市の小学校の給食で、イメージです。</p>
+        </div>
+        <div class="tour-photo"><img src="assets/tour3_kyushoku.webp" alt="宗像市の小学校の給食（イメージ）" width="900" height="600" loading="lazy" decoding="async"></div>
+      </article>
+
+      <article class="tour">
+        <div class="tour-text">
+          <p class="tour-no">第1回<span>開催終了</span></p>
+          <p class="date"><small>2026年</small><b>11</b>月<b>3</b>日（火・祝）</p>
+          <h3><span class="nb">親子で体感！</span><wbr><span class="nb">むなかた子ども大学×</span><wbr><span class="nb">宗像ライフ体感ツアー</span></h3>
+          <p>お子様は年に1度の職業体験イベント「<span class="nb">むなかた子ども大学</span> <span class="nb">メインキャンパス」で</span>1日を過ごし、保護者の方は先輩移住者とのランチ交流会やモデルハウス見学で宗像の暮らしを体感しました。</p>
+          <a class="link" href="tour1/">開催の記録と参加者の声を見る</a>
+        </div>
+        <div class="tour-photo"><img src="assets/tour1/tour1_01.webp" alt="第1回の様子（グローバルアリーナ・むなかた子ども大学の会場）" width="1200" height="900" loading="lazy" decoding="async"></div>
+      </article>
     </section>
 
-    <!-- Tour Lineup Section -->
-    <section id="tours" class="section section--canvas">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">01</span>
-            <span class="section-subtitle">Tour Lineup</span>
-          </div>
-          <h2 class="section-title">開催一覧</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <!-- 主役：第2回（申込受付中）ワイドフィーチャーカード -->
-        <article class="featured-tour reveal">
-          <div class="featured-tour-media">
-            <img src="assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培で赤く実るいちご" width="1200" height="675" loading="lazy" decoding="async">
-            <div class="featured-tour-badges">
-              <span class="tour-badge tour-badge--open">申込受付中</span>
-              <span class="tour-badge tour-badge--avail">空きあり</span>
-            </div>
-          </div>
-          <div class="featured-tour-body">
-            <div class="tour-meta-line">
-              <span>
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                2027年1月16日(土) 9:30〜14:30頃
-              </span>
-              <span>
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                定員 20名（先着順）
-              </span>
-            </div>
-            <h3 class="featured-tour-title">
-              <span class="phrase">【第2回】</span><span class="phrase">いちご狩りと住まい見学</span> <span class="phrase">宗像ライフ体感ツアー</span>
-            </h3>
-            <p class="featured-tour-desc">
-              宗像に家を建てたご家族のお宅を訪ね、先輩移住者と宗像の食材を使ったお昼ごはん。午後は、宮崎県から移住して農業を始めた2人が営む「宗像いちごファーム」でいちご狩りを楽しみます。
-            </p>
-            <div class="tour-keyfacts">
-              <div>申込受付：<strong>12月1日(火)〜1月11日(月)17:00締切</strong>（まだお申し込みいただけます）</div>
-              <div>参加費：<strong>無料</strong>（いちご狩り込み・昼食代は別途）</div>
-            </div>
-            <div>
-              <a href="tour2/" class="btn btn-primary">
-                第2回の詳細・お申し込みへ
-                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 下段2列：第1回（開催終了）＆ 第3回（準備中） -->
-        <div class="tours-subgrid reveal">
-          <!-- 第1回 -->
-          <article class="tour-card tour-card--closed">
-            <div class="tour-card-media">
-              <span class="tour-badge tour-badge--closed">開催終了</span>
-              <img src="assets/tour1/tour1_01.webp" alt="第1回の様子（グローバルアリーナ・むなかた子ども大学の会場）" width="1200" height="900" loading="lazy" decoding="async">
-            </div>
-            <div class="tour-card-body">
-              <div class="tour-meta-line">
-                <span>2026年11月3日(火・祝) 開催</span>
-              </div>
-              <h3 class="tour-card-title">
-                <span class="phrase">【第1回】親子で体感！</span><span class="phrase">むなかた子ども大学×</span><span class="phrase">宗像ライフ体感ツアー</span>
-              </h3>
-              <p class="tour-card-desc">
-                お子様は年に1度の職業体験イベント「むなかた子ども大学 メインキャンパス」で1日を過ごし、保護者の方は先輩移住者とのランチ交流会やモデルハウス見学で宗像の暮らしを体感しました。
-              </p>
-              <div class="tour-card-footer">
-                <a href="tour1/" class="btn btn-secondary btn-sm">
-                  開催の記録・参加者の声を見る
-                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 第3回 -->
-          <article class="tour-card">
-            <div class="tour-card-media">
-              <span class="tour-badge tour-badge--upcoming">準備中</span>
-              <img src="assets/tour3_kyushoku.webp" alt="宗像市の小学校の給食（イメージ）" width="900" height="600" loading="lazy" decoding="async">
-            </div>
-            <div class="tour-card-body">
-              <div class="tour-meta-line">
-                <span>2027年2月20日(土) 開催予定</span>
-              </div>
-              <h3 class="tour-card-title">
-                <span class="phrase">【第3回】</span><span class="phrase">宗像ライフ体感ツアー</span>
-              </h3>
-              <p class="tour-card-desc">
-                2026年度の第3回ツアーは現在企画を準備中です。行程や申込受付の開始時期が決まり次第、この特設サイトでお知らせします。
-              </p>
-              <div class="tour-card-footer">
-                <span class="tour-card-status-note">詳細は決まり次第公開します</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Overview Section -->
-    <section id="about" class="section section--surface">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-eyebrow">
-            <span class="section-index">02</span>
-            <span class="section-subtitle">Overview</span>
-          </div>
-          <h2 class="section-title">事業の概要</h2>
-          <span class="section-rule" aria-hidden="true"></span>
-        </div>
-
-        <div class="overview-card reveal">
-          <dl class="overview-dl">
-            <dt>主催</dt>
-            <dd>宗像市（経営企画課）</dd>
-
-            <dt>実施</dt>
-            <dd>株式会社Comunion</dd>
-
-            <dt>実施時期</dt>
-            <dd>2026年8月〜2027年2月（年間3回開催予定）</dd>
-
-            <dt>対象</dt>
-            <dd>宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）。</dd>
-
-            <dt>参加費</dt>
-            <dd><strong>無料</strong></dd>
-
-            <dt>定員</dt>
-            <dd>
-              第2回は合計20名（1組最大5名）。<br>
-              <span class="note-list"><span>※申込方法・締切・1組の人数上限・昼食などの条件は、各回のページでご確認ください。</span></span>
-            </dd>
-
-            <dt>保険について</dt>
-            <dd>万が一の事故に備え、参加者全員に保険を適用します（保険代は主催者（宗像市）負担）。</dd>
-          </dl>
-        </div>
+    <!-- 事業の概要 -->
+    <section class="row" id="about">
+      <div class="row-l"><h2>事業の概要</h2></div>
+      <div class="row-r">
+        <dl class="spec">
+          <div><dt>主催</dt><dd>宗像市（経営企画課）</dd></div>
+          <div><dt>実施</dt><dd><span class="nb">株式会社Comunion</span></dd></div>
+          <div><dt>実施時期</dt><dd>2026年8月〜2027年2月（年間3回開催予定）</dd></div>
+          <div><dt>対象</dt><dd>宗像市外にお住まいで、今後の住まいとして宗像市を検討している子育て世帯（これから家族が増えるご家庭を含みます）。</dd></div>
+          <div><dt>参加費</dt><dd>無料</dd></div>
+          <div><dt>定員</dt><dd><p>第2回は合計20名（1組最大5名）。</p><p class="note">申込方法・締切・1組の人数上限・昼食などの条件は、各回のページでご確認ください。</p></dd></div>
+          <div><dt>保険</dt><dd>万が一の事故に備え、参加者全員に保険を適用します（保険代は主催者（宗像市）負担）。</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- お試し居住の案内 -->
-    <section id="trial" class="section section--warm section--compact">
-      <div class="container">
-        <div class="trial-card reveal">
-          <div>
-            <span class="trial-kicker">Trial Residence</span>
-            <h2 class="trial-title"><span class="phrase">もっと宗像の暮らしを</span><span class="phrase">知りたい方へ</span></h2>
-            <p class="trial-text">
-              市内の一軒家に2泊3日〜4泊5日滞在できる「お試し居住体験プログラム」もあります。宿泊費から1泊10,000円を宗像市が補助します（市内ホテルをご利用の場合は補助の対象外です）。
-            </p>
-          </div>
-          <div>
-            <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              お試し居住について見る
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
+    <section class="row row--last" id="trial">
+      <div class="row-l">
+        <h2>もっと宗像の暮らしを<br class="pc">知りたい方へ</h2>
+      </div>
+      <div class="row-r">
+        <p class="lead">市内の一軒家に2泊3日〜4泊5日滞在できる<span class="nb">「お試し居住体験プログラム」も</span><wbr>あります。宿泊費から1泊10,000円を宗像市が補助します（市内ホテルをご利用の場合は補助の対象外です）。</p>
+        <a class="link" href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer">お試し居住について見る</a>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer" id="contact">
-    <div class="container">
-      <div class="footer-top">
-        <div>
-          <div class="footer-logo">
-            <span class="logo-mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" class="icon"><path d="M5 17H4a1 1 0 0 1-1-1V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v9a1 1 0 0 1-1 1h-1"/><path d="M3 11h18"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M9.5 17.5h5"/></svg>
-            </span>
-            <span class="footer-logo-name">宗像市暮らし体感バスツアー</span>
-          </div>
-          <p class="footer-desc">
-            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加をお待ちしております。
-          </p>
-          <p class="footer-updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">お問い合わせ窓口</h2>
-          <div class="footer-contact-list">
-            <div class="footer-contact-item">
-              <span class="footer-contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
-              </span>
-              <div>
-                <span class="footer-contact-role">主催</span>
-                宗像市 経営企画課<br>
-                〒811-3492 福岡県宗像市東郷一丁目1番1号<br>
-                TEL <a href="tel:0940-36-1284">0940-36-1284</a>
-              </div>
-            </div>
-            <div class="footer-contact-item">
-              <span class="footer-contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </span>
-              <div>
-                <span class="footer-contact-role">実施事業者／お申し込み窓口</span>
-                株式会社Comunion<br>
-                TEL <a href="tel:050-3552-4484">050-3552-4484</a><br>
-                <a href="mailto:info@munakata.keizai.biz">info@munakata.keizai.biz</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">関連リンク</h2>
-          <div class="footer-links-list">
-            <a href="https://www.city.munakata.lg.jp/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 公式サイト</span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-            <a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 移住・定住ポータルサイト<wbr><span class="phrase">「ムナカタに住む。」</span></span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-            <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>お試し居住体験プログラム</span>
-              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            </a>
-          </div>
-        </div>
+  <footer class="ft" id="contact">
+    <div class="row">
+      <div class="row-l">
+        <h2>お問い合わせ</h2>
+        <p>宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した<span class="nb">「ちょうどいい田舎」です。</span>皆さまのご参加をお待ちしております。</p>
       </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Munakata City &amp; 株式会社Comunion. All rights reserved.</p>
-        <div>
-          <a href="tour2/#privacy">個人情報保護方針</a>
+      <div class="row-r">
+        <div class="ft-who">
+          <h3><span>お申し込み窓口・実施事業者</span><span class="nb">株式会社Comunion</span></h3>
+          <a class="ft-tel" href="tel:050-3552-4484"><span class="nb">050-3552-4484</span></a><br>
+          <a class="ft-mail" href="mailto:info@munakata.keizai.biz">info@munakata.keizai.biz</a>
         </div>
+        <div class="ft-who">
+          <h3><span>主催</span>宗像市 経営企画課</h3>
+          <a class="ft-tel" href="tel:0940-36-1284"><span class="nb">0940-36-1284</span></a>
+          <p>〒811-3492 福岡県宗像市東郷一丁目1番1号</p>
+        </div>
+        <ul class="ft-links">
+          <li><a href="https://www.city.munakata.lg.jp/" target="_blank" rel="noopener noreferrer">宗像市 公式サイト</a></li>
+          <li><a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer">宗像市 移住・定住ポータルサイト「ムナカタに住む。」</a></li>
+          <li><a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer">お試し居住体験プログラム</a></li>
+          <li><a href="tour2/#privacy">個人情報保護方針</a></li>
+        </ul>
       </div>
+    </div>
+    <div class="ft-end">
+      <p>最終更新：<time datetime="2026-12-26"><span class="nb">2026年12月26日</span></time></p>
+      <p>&copy; 2026 Munakata City &amp; <span class="nb">株式会社Comunion</span>. All rights reserved.</p>
     </div>
   </footer>
 
-  <script src="app.js?v=2.1.0" defer></script>
+  <script src="app.js?v=3.0.0" defer></script>
 </body>
 </html>
