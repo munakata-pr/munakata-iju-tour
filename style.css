@@ -655,6 +655,11 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; marg
   .ft .row-r { padding-top: 36px; }
   .ft-end { flex-direction: column; }
 }
+/* 幅360pxの端末でも、書体が届く前の仮の文字で日時・締切が2行に折れないようにする（届いた時に下がずれない） */
+@media (max-width: 374px) {
+  .facts div { grid-template-columns: 4.375em 1fr; }
+  .facts .gap { margin-right: 0.25em; }
+}
 @media (max-width: 340px) {
   .hd-apply { margin-left: 8px; font-size: 0.9375rem; }
 }
