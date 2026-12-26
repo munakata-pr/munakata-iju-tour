@@ -38,7 +38,7 @@ jobs:
           # 公開ページで参照しているアセットのみを配信（開発スクリプト・未使用画像・元JPG/PNGを除外）
           for f in \
             favicon.png apple-touch-icon.png ogp.jpg \
-            hero_panorama.webp hero_cityscape.webp \
+            hero_panorama.webp hero_panorama_sp.webp hero_cityscape.webp hero_cityscape_sp.webp \
             tour2_togo_station.webp tour2_michinoeki.webp tour2_michinoeki_market.webp tour2_michinoeki_tai.webp \
             tour2_house.webp tour2_shokushin_cooking.webp tour2_shokushin_meal.webp tour2_ichigo.webp \
             tour3_kyushoku.webp \

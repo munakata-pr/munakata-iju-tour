@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' https://script.google.com; object-src 'none'">
 
   <!-- Google tag (gtag.js) - Google アナリティクス（GA4） -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R87EMJB9LG"></script>
@@ -34,19 +35,36 @@
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Structured Data (JSON-LD @graph: Event + FAQPage + BreadcrumbList + Organization) -->
+  <!-- Structured Data (JSON-LD @graph: WebPage + Event + FAQPage + BreadcrumbList + Organizations) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "GovernmentOrganization",
+        "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city",
+        "name": "福岡県宗像市（経営企画課）",
+        "url": "https://www.city.munakata.lg.jp/",
+        "telephone": "0940-36-1284"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion",
+        "name": "株式会社Comunion",
+        "url": "https://comunion.jp",
+        "telephone": "050-3552-4484",
+        "email": "info@munakata.keizai.biz"
+      },
       {
         "@type": "WebPage",
         "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/tour2/#webpage",
         "url": "https://iju-tour.munakatashi-otameshi-kyojyu.com/tour2/",
         "name": "【第2回】いちご狩りと住まい見学 宗像ライフ体感ツアー",
         "datePublished": "2026-11-30",
-        "dateModified": "2026-12-25",
-        "inLanguage": "ja"
+        "dateModified": "2026-12-26",
+        "inLanguage": "ja",
+        "author": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city" },
+        "publisher": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion" }
       },
       {
         "@type": "Event",
@@ -66,27 +84,17 @@
         "isAccessibleForFree": true,
         "location": {
           "@type": "Place",
-          "name": "JR東郷駅（集合・解散）／赤間地区コミュニティ・センター／宗像いちごファームほか",
+          "name": "JR東郷駅（集合・解散）ほか宗像市内各所",
           "address": {
             "@type": "PostalAddress",
             "addressCountry": "JP",
             "addressRegion": "福岡県",
-            "addressLocality": "宗像市",
-            "streetAddress": "赤間2丁目3-1（昼食会場）ほか"
+            "addressLocality": "宗像市"
           }
         },
         "organizer": [
-          {
-            "@type": "GovernmentOrganization",
-            "name": "福岡県宗像市（経営企画課）",
-            "url": "https://www.city.munakata.lg.jp/"
-          },
-          {
-            "@type": "Organization",
-            "name": "株式会社Comunion",
-            "url": "https://comunion.jp",
-            "telephone": "050-3552-4484"
-          }
+          { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city" },
+          { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion" }
         ],
         "offers": {
           "@type": "Offer",
@@ -184,7 +192,7 @@
   <!-- Favicon & Theme -->
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#163C54">
+  <meta name="theme-color" content="#14364B">
 
   <!-- Performance: Preload Hero Image & Non-blocking Fonts -->
   <link rel="preload" as="image" href="../assets/tour2_ichigo.webp" fetchpriority="high">
@@ -194,7 +202,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"></noscript>
 
-  <link rel="stylesheet" href="../style.css?v=2.0.0">
+  <link rel="stylesheet" href="../style.css?v=2.1.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">本文へスキップ</a>
@@ -221,6 +229,10 @@
           <li><a href="#terms" class="nav-link">注意事項</a></li>
           <li><a href="../" class="nav-link">事業トップへ</a></li>
         </ul>
+        <div class="nav-mobile-cta">
+          <p class="nav-mobile-cta-note">2027年1月16日(土) 開催・参加無料<br>申込締切：<strong>1月11日(月)17:00</strong>（空きあり）</p>
+          <a href="#booking" class="btn btn-primary btn-sm">ツアーに申し込む</a>
+        </div>
       </nav>
 
       <a href="#booking" class="header-cta"><span class="header-cta-long">ツアーに</span>申し込む</a>
@@ -248,21 +260,21 @@
 
             <div class="hero-meta-row">
               <span class="hero-kicker">宗像市 暮らし体感バスツアー 第2回</span>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span class="phrase">まだお申し込みいただけます</span><span class="phrase">（空きあり）</span></span>
+              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span class="status-pill-text"><span class="phrase">まだお申し込みいただけます</span><span class="phrase">（空きあり）</span></span></span>
             </div>
 
             <h1 class="hero-title">
               <span class="phrase">住む街、</span><span class="phrase">まだ迷っていますか？</span>
             </h1>
             <p class="hero-desc">
-              宗像に家を建てた先輩のお住まいを見学し、先輩移住者とお昼ごはん。午後は移住して農園を始めた2人のいちご畑でいちご狩り。宗像の暮らしを1日で体感するツアーです。
+              宗像に家を建てた先輩のお住まい見学、先輩移住者との昼食交流会、そして農園でのいちご狩り。宗像の日常を1日で体感する公式ツアーです。
             </p>
 
             <ul class="hero-facts">
               <li class="hero-fact">
                 <span class="hero-fact-label">開催日</span>
                 <div class="hero-fact-main">
-                  <span class="hero-fact-value">2027年1月16日(土)</span>
+                  <span class="hero-fact-value tnum">1/16(土)</span>
                   <span class="hero-fact-note">9:30〜14:30頃・JR東郷駅</span>
                 </div>
               </li>
@@ -276,7 +288,7 @@
               <li class="hero-fact hero-fact--deadline">
                 <span class="hero-fact-label">申込締切</span>
                 <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/11(月) 17:00</span>
+                  <span class="hero-fact-value tnum">1/11 17:00</span>
                   <span class="hero-fact-note">先着順（定員20名）・空きあり</span>
                 </div>
               </li>
@@ -293,16 +305,19 @@
 
           <div class="hero-visual">
             <div class="hero-collage">
-              <figure class="hero-collage-item hero-collage-item--main">
-                <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培のいちご" width="1200" height="675" fetchpriority="high" decoding="async">
+              <figure class="hero-collage-item hero-collage-item--main hero-collage-item--ichigo">
+                <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培で赤く実るいちご" width="1200" height="675" fetchpriority="high" decoding="async">
                 <figcaption class="hero-collage-label">宗像いちごファーム</figcaption>
               </figure>
               <figure class="hero-collage-item">
                 <img src="../assets/tour2_shokushin_meal.webp" alt="宗像市食生活改善推進会（食進会）がつくった地元魚料理" width="800" height="600" decoding="async">
                 <figcaption class="hero-collage-label">地元の手料理</figcaption>
               </figure>
-              <figure class="hero-collage-item">
-                <img src="../assets/hero_cityscape.webp" alt="JR東郷駅と宗像市の街並み" width="1600" height="900" decoding="async">
+              <figure class="hero-collage-item hero-collage-item--city">
+                <picture>
+                  <source media="(max-width: 768px)" srcset="../assets/hero_cityscape_sp.webp" width="720" height="960">
+                  <img src="../assets/hero_cityscape.webp" alt="JR東郷駅と宗像市の街並み" width="1600" height="900" decoding="async">
+                </picture>
                 <figcaption class="hero-collage-label">JR東郷駅と街並み</figcaption>
               </figure>
             </div>
@@ -311,66 +326,59 @@
       </div>
     </section>
 
-    <!-- 4つの体験ハイライト（スマホでも最初から魅力が一望できる） -->
-    <section id="highlights" class="section section--surface">
+    <!-- 4つの体験ハイライト（写真重複ゼロのエディトリアル・インデックス） -->
+    <section id="highlights" class="section section--surface section--compact">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Highlights</span>
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="section-subtitle">Highlights</span>
+          </div>
           <h2 class="section-title"><span class="phrase">この1日で体感できる</span><span class="phrase">4つの時間</span></h2>
           <span class="section-rule" aria-hidden="true"></span>
-          <p class="section-lead">観光パンフレットだけでは分からない、宗像の日常の「食・住まい・人」を貸切バスで効率よく巡ります。</p>
+          <p class="section-lead">観光パンフレットでは見えない宗像の日常の「食・住まい・人・実り」を、貸切バスで巡ります。</p>
         </div>
 
         <div class="highlights-grid reveal">
-          <article class="highlight-card">
-            <div class="highlight-media">
+          <a href="#step-michinoeki" class="highlight-card">
+            <div class="highlight-top">
               <span class="highlight-num">01</span>
-              <img src="../assets/tour2_michinoeki.webp" alt="道の駅むなかたの外観" width="1200" height="675" loading="lazy" decoding="async">
+              <span class="highlight-time">10:00</span>
             </div>
-            <div class="highlight-body">
-              <span class="highlight-time">10:00 — 10:30</span>
-              <h3 class="highlight-title">道の駅むなかた</h3>
-              <p class="highlight-desc">地元の農家さん・漁師さんの直売所で、宗像の豊かな食の日常を体感します。</p>
-            </div>
-          </article>
+            <h3 class="highlight-title">道の駅むなかた</h3>
+            <p class="highlight-desc">地元の農家・漁師の直売所で、宗像の食の豊かさを体感。</p>
+            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </a>
 
-          <article class="highlight-card">
-            <div class="highlight-media">
+          <a href="#step-house" class="highlight-card">
+            <div class="highlight-top">
               <span class="highlight-num">02</span>
-              <img src="../assets/tour2_house.webp" alt="新しい戸建て住宅の外観（イメージ）" width="1200" height="675" loading="lazy" decoding="async">
+              <span class="highlight-time">10:50</span>
             </div>
-            <div class="highlight-body">
-              <span class="highlight-time">10:50 — 11:40</span>
-              <h3 class="highlight-title">先輩のお宅訪問</h3>
-              <p class="highlight-desc">宗像に家を建てたご家族宅を見学。エリア選びや間取りの工夫を直接聞けます。</p>
-              <span class="highlight-note">※写真はイメージです</span>
-            </div>
-          </article>
+            <h3 class="highlight-title">先輩のお宅訪問</h3>
+            <p class="highlight-desc">宗像に家を建てたご家族宅を見学。エリア選びや間取りを質問。</p>
+            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </a>
 
-          <article class="highlight-card">
-            <div class="highlight-media">
+          <a href="#step-lunch" class="highlight-card">
+            <div class="highlight-top">
               <span class="highlight-num">03</span>
-              <img src="../assets/tour2_shokushin_meal.webp" alt="食進会の皆さんがつくった魚料理（イメージ）" width="800" height="600" loading="lazy" decoding="async">
+              <span class="highlight-time">12:00</span>
             </div>
-            <div class="highlight-body">
-              <span class="highlight-time">12:00 — 13:00</span>
-              <h3 class="highlight-title">食進会の昼食＆交流会</h3>
-              <p class="highlight-desc">先輩移住者と食卓を囲みながら子育て・仕事を相談。市の住宅支援制度もご案内。</p>
-              <span class="highlight-note">※当日メニューとは異なります</span>
-            </div>
-          </article>
+            <h3 class="highlight-title">食進会の昼食＆交流</h3>
+            <p class="highlight-desc">先輩移住者と食卓を囲み、子育て・仕事・市の支援制度を確認。</p>
+            <span class="highlight-jump">行程を見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </a>
 
-          <article class="highlight-card">
-            <div class="highlight-media">
+          <a href="#ichigo" class="highlight-card">
+            <div class="highlight-top">
               <span class="highlight-num">04</span>
-              <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培のいちご" width="1200" height="675" loading="lazy" decoding="async">
+              <span class="highlight-time">13:25</span>
             </div>
-            <div class="highlight-body">
-              <span class="highlight-time">13:25 — 14:15</span>
-              <h3 class="highlight-title">宗像いちごファーム</h3>
-              <p class="highlight-desc">移住して開園した運営者2人のお話を伺ったあと、ハウス内で約40分のいちご狩り。</p>
-            </div>
-          </article>
+            <h3 class="highlight-title">宗像いちごファーム</h3>
+            <p class="highlight-desc">移住して就農したお二人のお話と、高設ハウスでのいちご狩り。</p>
+            <span class="highlight-jump">詳しく見る <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+          </a>
         </div>
       </div>
     </section>
@@ -379,7 +387,10 @@
     <section id="about" class="section section--canvas">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Overview</span>
+          <div class="section-eyebrow">
+            <span class="section-index">02</span>
+            <span class="section-subtitle">Overview</span>
+          </div>
           <h2 class="section-title">ツアー概要</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -463,8 +474,11 @@
           </div>
 
           <div class="feature-body">
-            <div class="section-header section-header--left" style="margin-bottom: 22px;">
-              <span class="section-subtitle">Munakata Ichigo Farm</span>
+            <div class="section-header section-header--left" style="margin-bottom: 20px;">
+              <div class="section-eyebrow">
+                <span class="section-index">03</span>
+                <span class="section-subtitle">Munakata Ichigo Farm</span>
+              </div>
               <h2 class="section-title">宗像いちごファームとは</h2>
               <span class="section-rule" aria-hidden="true"></span>
             </div>
@@ -479,14 +493,14 @@
                   <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/><line x1="8" y1="19" x2="8" y2="21"/><line x1="12" y1="17" x2="12" y2="19"/><line x1="16" y1="19" x2="16" y2="21"/></svg>
                   高設栽培で雨の日も安心
                 </h3>
-                <p>ハウスの中でのいちご狩りなので、天気を気にせずお子様ともお楽しみいただけます。</p>
+                <p>ハウス内でのいちご狩りのため、天気を気にせずお子様ともお楽しみいただけます。</p>
               </div>
               <div class="feature-fact-box">
                 <h3>
                   <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
                   お話のあと約40分の体験
                 </h3>
-                <p>お二人から移住・就農のリアルな話を伺ったあと、いちご狩りを満喫できます。</p>
+                <p>移住・就農のリアルな話を伺ったあと、いちご狩りを満喫できます。</p>
               </div>
             </div>
 
@@ -505,112 +519,127 @@
       </div>
     </section>
 
-    <!-- Itinerary Section (Full-Width Photography Timeline) -->
+    <!-- Itinerary Section (Compact Editorial 2-Column Timeline) -->
     <section id="itinerary" class="section section--canvas">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Schedule</span>
+          <div class="section-eyebrow">
+            <span class="section-index">04</span>
+            <span class="section-subtitle">Schedule</span>
+          </div>
           <h2 class="section-title">当日のスケジュール</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
 
-        <p class="itinerary-note">※【第2回】2027年1月16日(土)開催のスケジュールです。当日の天候・交通状況等により一部変更となる場合があります。</p>
+        <p class="itinerary-note">※【第2回】2027年1月16日(土)開催の行程です。天候や交通状況等により一部変更となる場合があります。</p>
 
         <div class="timeline">
           <div class="timeline-item reveal">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">09:30</span>
-                <h3 class="timeline-title">JR東郷駅 集合・受付</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">09:30</span>
+                  <h3 class="timeline-title">JR東郷駅 集合・受付</h3>
+                </div>
+                <p class="timeline-desc">JR東郷駅に集合し、受付のあと貸切バスで出発します。</p>
               </div>
-              <p class="timeline-desc">JR東郷駅に集合し、受付のあと貸切バスで出発します。</p>
-              <div class="timeline-media">
-                <img src="../assets/tour2_togo_station.webp" alt="JR東郷駅の外観" width="1200" height="675" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/tour2_togo_station.webp" alt="JR東郷駅の外観" width="1200" height="675" loading="lazy" decoding="async">
+                </div>
               </div>
             </div>
           </div>
 
-          <div class="timeline-item reveal">
+          <div class="timeline-item reveal" id="step-michinoeki">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">10:00 〜 10:30</span>
-                <h3 class="timeline-title">道の駅むなかた</h3>
-              </div>
-              <p class="timeline-desc">
-                地元の農家さんや漁師さんが出品する直売所でお買い物（ご購入は各自のご負担です）。生鮮品をお持ち帰りの方は、クーラーボックス等をご持参ください。
-              </p>
-              <div class="timeline-media">
-                <img src="../assets/tour2_michinoeki.webp" alt="道の駅むなかたの外観" width="1200" height="675" loading="lazy" decoding="async">
-              </div>
-              <div class="timeline-media-pair">
-                <div class="timeline-media">
-                  <img src="../assets/tour2_michinoeki_market.webp" alt="道の駅むなかたの直売所の中" width="800" height="600" loading="lazy" decoding="async">
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">10:00 〜 10:30</span>
+                  <h3 class="timeline-title">道の駅むなかた</h3>
                 </div>
+                <p class="timeline-desc">
+                  地元の農家さんや漁師さんが出品する直売所でお買い物（ご購入は各自のご負担です）。生鮮品をお持ち帰りの方は、クーラーボックス等をご持参ください。
+                </p>
+              </div>
+              <div class="timeline-media-col">
                 <div class="timeline-media">
-                  <img src="../assets/tour2_michinoeki_tai.webp" alt="道の駅むなかたに並ぶ新鮮な鯛" width="800" height="600" loading="lazy" decoding="async">
+                  <img src="../assets/tour2_michinoeki.webp" alt="道の駅むなかたの外観" width="1200" height="675" loading="lazy" decoding="async">
+                </div>
+                <div class="timeline-media-pair">
+                  <div class="timeline-media">
+                    <img src="../assets/tour2_michinoeki_market.webp" alt="道の駅むなかたの直売所の中" width="800" height="600" loading="lazy" decoding="async">
+                  </div>
+                  <div class="timeline-media">
+                    <img src="../assets/tour2_michinoeki_tai.webp" alt="道の駅むなかたに並ぶ新鮮な鯛" width="800" height="600" loading="lazy" decoding="async">
+                  </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="timeline-item reveal">
+          <div class="timeline-item reveal" id="step-house">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">10:50 〜 11:40</span>
-                <h3 class="timeline-title">先輩のお宅訪問</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">10:50 〜 11:40</span>
+                  <h3 class="timeline-title">先輩のお宅訪問</h3>
+                </div>
+                <p class="timeline-desc">
+                  宗像に家を建てたご家族のお住まいを見学します。間取りや暮らしの工夫、エリア選びの決め手などを直接お聞きください。
+                  <span class="timeline-subnote">※訪問先は、参加が決まった方にお知らせします。</span>
+                </p>
               </div>
-              <p class="timeline-desc">
-                宗像に家を建てたご家族のお住まいを見学します。間取りや暮らしの工夫、エリア選びの決め手などを直接お聞きください。
-                <span class="timeline-subnote">※訪問先は、参加が決まった方にお知らせします。</span>
-              </p>
-              <div class="timeline-media">
-                <img src="../assets/tour2_house.webp" alt="新しい戸建て住宅の外観（イメージ）" width="1200" height="675" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/tour2_house.webp" alt="新しい戸建て住宅の外観（イメージ）" width="1200" height="675" loading="lazy" decoding="async">
+                </div>
+                <span class="media-caption">※写真はイメージです。実際の訪問先とは異なります。</span>
               </div>
-              <span class="media-caption">※写真はイメージです。実際の訪問先とは異なります。</span>
             </div>
           </div>
 
-          <div class="timeline-item reveal">
+          <div class="timeline-item reveal" id="step-lunch">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">12:00 〜 13:00</span>
-                <h3 class="timeline-title">昼食・先輩移住者との交流会</h3>
-              </div>
-              <p class="timeline-desc">
-                食進会の皆さんが用意する昼食をとりながら、先輩移住者と交流します。子育て・仕事・暮らしのことを気軽に質問できます。市の担当者から、住まいの支援制度（空き家・空き地バンク、中古住宅の購入補助など）もご説明します。
-                <span class="timeline-subnote">※会場：赤間地区コミュニティ・センター／昼食代：大人（中学生以上）1,000円・小学生500円（当日会場で事務局にお支払い）。普通食の未就学児は無料・乳幼児等は各自準備。個別の食物アレルギーへの対応はできません。</span>
-              </p>
-              <div class="timeline-media-pair">
-                <div class="timeline-media">
-                  <img src="../assets/tour2_shokushin_cooking.webp" alt="食進会の皆さんの調理の様子（魚の粗の下ごしらえ）" width="800" height="600" loading="lazy" decoding="async">
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">12:00 〜 13:00</span>
+                  <h3 class="timeline-title">昼食・先輩移住者との交流会</h3>
                 </div>
-                <div class="timeline-media">
-                  <img src="../assets/tour2_shokushin_meal.webp" alt="食進会の皆さんがつくった魚料理（ブリの照り焼き丼・ブリ大根・みそ汁など）" width="800" height="600" loading="lazy" decoding="async">
-                </div>
+                <p class="timeline-desc">
+                  食進会の皆さんが用意する昼食をとりながら、先輩移住者と交流します。子育て・仕事・暮らしのことを気軽に質問できます。市の担当者から、住まいの支援制度（空き家・空き地バンク、中古住宅の購入補助など）もご説明します。
+                  <span class="timeline-subnote">※会場：赤間地区コミュニティ・センター／昼食代：大人（中学生以上）1,000円・小学生500円（当日会場で事務局にお支払い）。普通食の未就学児は無料・乳幼児等は各自準備。個別の食物アレルギーへの対応はできません。</span>
+                </p>
               </div>
-              <span class="media-caption">※写真は食進会の皆さんの料理の勉強会の様子です（当日のメニューとは異なります）。写真：宗像経済新聞</span>
+              <div class="timeline-media-col">
+                <div class="timeline-media-pair timeline-media-pair--solo">
+                  <div class="timeline-media">
+                    <img src="../assets/tour2_shokushin_cooking.webp" alt="食進会の皆さんの調理の様子（魚の粗の下ごしらえ）" width="800" height="600" loading="lazy" decoding="async">
+                  </div>
+                  <div class="timeline-media">
+                    <img src="../assets/tour2_shokushin_meal.webp" alt="食進会の皆さんがつくった魚料理（ブリの照り焼き丼・ブリ大根・みそ汁など）" width="800" height="600" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <span class="media-caption">※写真は食進会の勉強会の様子です（当日メニューとは異なります）。写真：宗像経済新聞</span>
+              </div>
             </div>
           </div>
 
-          <div class="timeline-item reveal">
+          <div class="timeline-item reveal" id="step-ichigo">
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-head">
                 <span class="timeline-time">13:25 〜 14:15</span>
-                <h3 class="timeline-title">宗像いちごファーム</h3>
+                <h3 class="timeline-title">宗像いちごファーム（お話＆いちご狩り）</h3>
               </div>
               <p class="timeline-desc">
-                運営者のお二人から、宗像に移住して農園を始めるまでのお話を伺ったあと、いちご狩り（約40分）をお楽しみください。ハウス栽培なので雨の日も実施します。<br>
-                <a href="https://munakata-itchigofarm.com/" target="_blank" rel="noopener noreferrer" class="inline-link">宗像いちごファームのサイトを見る</a>
+                運営者のお二人から、宗像に移住して農園を始めるまでのお話を伺ったあと、高設栽培のハウス内でいちご狩り（約40分）をお楽しみください（雨の日も実施）。<br>
+                <a href="#ichigo" class="inline-link">農園の詳しい紹介を見る</a>　／　<a href="https://munakata-itchigofarm.com/" target="_blank" rel="noopener noreferrer" class="inline-link">宗像いちごファーム公式サイト</a>
               </p>
-              <div class="timeline-media">
-                <img src="../assets/tour2_ichigo.webp" alt="宗像いちごファームの高設栽培のいちご" width="1200" height="675" loading="lazy" decoding="async">
-              </div>
-              <span class="media-caption">写真：宗像経済新聞</span>
             </div>
           </div>
 
@@ -632,7 +661,10 @@
     <section id="voices" class="section section--warm">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Voices from 1st Tour</span>
+          <div class="section-eyebrow">
+            <span class="section-index">05</span>
+            <span class="section-subtitle">Voices from 1st Tour</span>
+          </div>
           <h2 class="section-title"><span class="phrase">前回（第1回）</span><span class="phrase">参加者の声</span></h2>
           <span class="section-rule" aria-hidden="true"></span>
           <p class="section-lead">2026年11月3日に開催した第1回ツアーの参加者アンケートより抜粋しています。</p>
@@ -654,11 +686,15 @@
 
           <div class="gallery-grid">
             <figure class="gallery-card">
-              <img src="../assets/tour1/tour1_02.webp" alt="第1回ツアーでモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async">
+              <div class="gallery-media">
+                <img src="../assets/tour1/tour1_02.webp" alt="第1回ツアーでモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
               <figcaption>第1回の住まい見学の様子</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="../assets/tour1/tour1_01.webp" alt="第1回ツアーでむなかた子ども大学の会場を見学する参加者" width="1200" height="900" loading="lazy" decoding="async">
+              <div class="gallery-media">
+                <img src="../assets/tour1/tour1_01.webp" alt="第1回ツアーでむなかた子ども大学の会場を見学する参加者" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
               <figcaption>第1回イベント会場の見学</figcaption>
             </figure>
           </div>
@@ -674,7 +710,10 @@
     <section id="faq" class="section section--surface">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">FAQ</span>
+          <div class="section-eyebrow">
+            <span class="section-index">06</span>
+            <span class="section-subtitle">FAQ</span>
+          </div>
           <h2 class="section-title">よくある質問</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -770,17 +809,16 @@
     <!-- Booking Form Section -->
     <section id="booking" class="section section--canvas">
       <div class="container">
-        <div class="booking-card reveal">
+        <div class="booking-card">
           <div class="booking-header">
             <span class="section-subtitle">Application</span>
             <h2>ツアーお申し込み</h2>
             <div class="booking-availability">
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              現在まだお申し込みいただけます（空きあり）
+              <span><span class="phrase">現在まだお申し込みいただけます</span><span class="phrase">（空きあり）</span></span>
             </div>
             <p>
-              【第2回】2027年1月16日(土)開催分のお申し込みを受け付けています。<br>
-              申込締切：<strong>1月11日(月)17:00</strong>／先着順で受け付け、1月12日(火)までに参加の可否をメールでご連絡します。定員に達したあとのお申し込みは、キャンセル待ちとして承ります。
+              【第2回】2027年1月16日(土)開催分のお申し込みを受け付けています。申込締切は<strong>1月11日(月)17:00</strong>です。先着順で受け付け、1月12日(火)までに参加の可否をメールでご連絡します（定員後はキャンセル待ち）。
             </p>
           </div>
 
@@ -1054,7 +1092,7 @@
             </div>
 
             <div class="form-submit-container">
-              <div id="formErrorSummary" class="form-error-summary" role="alert" aria-live="polite"></div>
+              <div id="formErrorSummary" class="form-error-summary" role="alert" aria-live="polite" tabindex="-1"></div>
               <button type="submit" class="btn btn-primary btn-submit">ツアーに申し込む</button>
               <p class="form-submit-note">
                 送信後、ご入力のメールアドレス宛に受付確認メールをお送りします。<br>
@@ -1067,10 +1105,13 @@
     </section>
 
     <!-- Terms & Policies Section (Accessible Accordions) -->
-    <section id="terms" class="section section--surface">
+    <section id="terms" class="section section--surface section--compact">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Terms &amp; Policy</span>
+          <div class="section-eyebrow">
+            <span class="section-index">07</span>
+            <span class="section-subtitle">Terms &amp; Policy</span>
+          </div>
           <h2 class="section-title">注意事項・個人情報保護方針</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -1078,7 +1119,7 @@
         <div class="accordion-list reveal" data-single-open="false">
           <div class="accordion-item" id="notice">
             <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c1">
-              <span class="accordion-title">ツアーご参加にあたっての注意事項</span>
+              <span class="accordion-title-wrap"><span class="accordion-title">ツアーご参加にあたっての注意事項</span></span>
               <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
             </button>
             <div class="accordion-content" id="terms-c1">
@@ -1104,7 +1145,7 @@
 
           <div class="accordion-item" id="insurance">
             <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c2">
-              <span class="accordion-title">旅行契約・レクリエーション保険について</span>
+              <span class="accordion-title-wrap"><span class="accordion-title">旅行契約・レクリエーション保険について</span></span>
               <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
             </button>
             <div class="accordion-content" id="terms-c2">
@@ -1120,7 +1161,7 @@
 
           <div class="accordion-item" id="privacy">
             <button type="button" class="accordion-header" aria-expanded="false" aria-controls="terms-c3">
-              <span class="accordion-title">個人情報保護方針</span>
+              <span class="accordion-title-wrap"><span class="accordion-title">個人情報保護方針</span></span>
               <span class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="icon"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
             </button>
             <div class="accordion-content" id="terms-c3">
@@ -1141,7 +1182,7 @@
     </section>
 
     <!-- お試し居住の案内（申込フォームの下へ移動し、申込直前の外部離脱を防止） -->
-    <section class="section section--warm">
+    <section class="section section--warm section--compact">
       <div class="container">
         <div class="trial-card reveal">
           <div>
@@ -1191,9 +1232,9 @@
             <span class="footer-logo-name">宗像市暮らし体感バスツアー</span>
           </div>
           <p class="footer-desc">
-            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加を心よりお待ちしております。
+            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加をお待ちしております。
           </p>
-          <p class="footer-updated">最終更新：<time datetime="2026-12-25">2026年12月25日</time></p>
+          <p class="footer-updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
         </div>
 
         <div>
@@ -1232,7 +1273,7 @@
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 移住・定住ポータルサイト「ムナカタに住む。」</span>
+              <span>宗像市 移住・定住ポータルサイト<wbr><span class="phrase">「ムナカタに住む。」</span></span>
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
@@ -1252,6 +1293,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=2.0.0" defer></script>
+  <script src="../app.js?v=2.1.0" defer></script>
 </body>
 </html>

@@ -1,12 +1,21 @@
-// 宗像市暮らし体感バスツアー 特設サイト スクリプト（v2.0.0）
-// 第2回（2027年1月16日開催）申込フォーム送信・A11yアコーディオン・モバイルメニュー・スクロール演出
+// 宗像市暮らし体感バスツアー 特設サイト スクリプト（v2.1.0）
+// 第2回（2027年1月16日開催）申込フォーム送信・A11yアコーディオン・モバイルメニュー・スクロール連動演出・ScrollSpy
 const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwRqmI1_GBfy4Nw-hOaZhFP9BHZOw3O5ALvrXNwZNk2BqwZYKZFOPaYYh1qBoAMTgI4/exec';
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // 1. Header Scroll Effect & Reading Progress Bar
+  // 1. Header Scroll Effect, Reading Progress Bar & Active Nav (ScrollSpy)
   const header = document.querySelector('.header');
   const progressBar = document.querySelector('.scroll-progress');
+  const hashNavLinks = Array.from(document.querySelectorAll('.nav-link[href^="#"]'));
+  const spyTargets = hashNavLinks
+    .map((link) => {
+      const id = link.getAttribute('href').slice(1);
+      const section = id ? document.getElementById(id) : null;
+      return section ? { link, section } : null;
+    })
+    .filter(Boolean);
+
   const updateScrollUI = () => {
     try {
       const y = window.scrollY;
@@ -18,15 +27,78 @@ document.addEventListener('DOMContentLoaded', () => {
         const pct = scrollable > 0 ? Math.min(100, Math.max(0, (y / scrollable) * 100)) : 0;
         progressBar.style.width = pct.toFixed(1) + '%';
       }
+      if (spyTargets.length > 0) {
+        const offset = (header ? header.offsetHeight : 72) + 80;
+        let current = null;
+        for (const item of spyTargets) {
+          if (item.section.getBoundingClientRect().top <= offset) {
+            current = item;
+          }
+        }
+        spyTargets.forEach((item) => {
+          const active = item === current;
+          item.link.classList.toggle('is-current', active);
+          if (active) item.link.setAttribute('aria-current', 'location');
+          else item.link.removeAttribute('aria-current');
+        });
+      }
     } catch (e) { /* 補助UIエラーで本体処理を止めない */ }
   };
   window.addEventListener('scroll', updateScrollUI, { passive: true });
   updateScrollUI();
 
-  // 2. Mobile Menu Toggle (Accessible <button> + Escape key)
+  // 2. Progressive-Enhancement Scroll Reveal (Never leaves content hidden)
+  try {
+    const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = Array.from(document.querySelectorAll('.reveal'));
+    if (!prefersReduced && 'IntersectionObserver' in window && revealEls.length > 0) {
+      const vh = window.innerHeight || 800;
+      revealEls.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh * 0.96) {
+          el.classList.add('is-visible');
+        }
+      });
+      document.documentElement.classList.add('js-reveal');
+
+      const revealPassed = () => {
+        const limit = (window.innerHeight || 800) + 180;
+        revealEls.forEach((el) => {
+          if (!el.classList.contains('is-visible') && el.getBoundingClientRect().top < limit) {
+            el.classList.add('is-visible');
+            io.unobserve(el);
+          }
+        });
+      };
+
+      const io = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight + 140) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { rootMargin: '0px 0px 140px 0px', threshold: 0 });
+
+      revealEls.forEach((el) => {
+        if (!el.classList.contains('is-visible')) io.observe(el);
+      });
+
+      window.addEventListener('scroll', revealPassed, { passive: true });
+      window.addEventListener('hashchange', () => setTimeout(revealPassed, 100));
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', () => setTimeout(revealPassed, 150));
+      });
+      setTimeout(revealPassed, 600);
+    }
+  } catch (e) {
+    document.documentElement.classList.remove('js-reveal');
+  }
+
+  // 3. Mobile Menu Toggle (Accessible <button> + Escape key)
   const menuToggle = document.getElementById('menuToggle');
   const nav = document.getElementById('nav');
-  const navLinks = document.querySelectorAll('.nav-link');
+  const navCloseTriggers = document.querySelectorAll('.nav-link, .nav-mobile-cta a');
 
   const setMenuOpen = (open) => {
     if (!menuToggle || !nav) return;
@@ -41,7 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
       setMenuOpen(!nav.classList.contains('active'));
     });
 
-    navLinks.forEach((link) => {
+    navCloseTriggers.forEach((link) => {
       link.addEventListener('click', () => setMenuOpen(false));
     });
 
@@ -162,6 +234,15 @@ document.addEventListener('DOMContentLoaded', () => {
     inputElement.removeAttribute('aria-invalid');
   }
 
+  function showFormSummaryError(message) {
+    const errorSummary = document.getElementById('formErrorSummary');
+    if (!errorSummary) return;
+    errorSummary.textContent = message;
+    errorSummary.classList.add('active');
+    errorSummary.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    try { errorSummary.focus({ preventScroll: true }); } catch (e) {}
+  }
+
   // 同行者ブロック（2〜5人目）の表示制御
   function updateCompanionBlocks() {
     const n = participantsCount();
@@ -192,41 +273,41 @@ document.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       let isValid = true;
+      let firstInvalidInput = null;
+      const markInvalid = (el, msg) => {
+        showError(el, msg);
+        if (!firstInvalidInput) firstInvalidInput = el;
+        isValid = false;
+      };
 
       const courseSelect = document.getElementById('tour_course');
       if (courseSelect && courseSelect.value === '') {
-        showError(courseSelect, '参加希望ツアーを選択してください。');
-        isValid = false;
+        markInvalid(courseSelect, '参加希望ツアーを選択してください。');
       } else {
         clearError(courseSelect);
       }
 
       const nameInput = document.getElementById('name');
       if (nameInput.value.trim() === '') {
-        showError(nameInput, 'お名前を入力してください。');
-        isValid = false;
+        markInvalid(nameInput, 'お名前を入力してください。');
       } else {
         clearError(nameInput);
       }
 
       const ageInput = document.getElementById('age');
       if (ageInput.value.trim() === '') {
-        showError(ageInput, '年齢を入力してください。');
-        isValid = false;
+        markInvalid(ageInput, '年齢を入力してください。');
       } else if (isNaN(ageInput.value) || parseInt(ageInput.value, 10) <= 0) {
-        showError(ageInput, '正しい年齢を入力してください。');
-        isValid = false;
+        markInvalid(ageInput, '正しい年齢を入力してください。');
       } else {
         clearError(ageInput);
       }
 
       const emailInput = document.getElementById('email');
       if (emailInput.value.trim() === '') {
-        showError(emailInput, 'メールアドレスを入力してください。');
-        isValid = false;
+        markInvalid(emailInput, 'メールアドレスを入力してください。');
       } else if (!EMAIL_PATTERN.test(emailInput.value.trim())) {
-        showError(emailInput, '有効なメールアドレス形式で入力してください。');
-        isValid = false;
+        markInvalid(emailInput, '有効なメールアドレス形式で入力してください。');
       } else {
         clearError(emailInput);
       }
@@ -234,35 +315,30 @@ document.addEventListener('DOMContentLoaded', () => {
       const phoneInput = document.getElementById('phone');
       phoneInput.value = normalizePhone(phoneInput.value);
       if (phoneInput.value === '') {
-        showError(phoneInput, '電話番号を入力してください。');
-        isValid = false;
+        markInvalid(phoneInput, '電話番号を入力してください。');
       } else if (!PHONE_PATTERN.test(phoneInput.value)) {
-        showError(phoneInput, '有効な電話番号を入力してください。');
-        isValid = false;
+        markInvalid(phoneInput, '有効な電話番号を入力してください。');
       } else {
         clearError(phoneInput);
       }
 
       const addressInput = document.getElementById('address');
       if (addressInput.value.trim() === '') {
-        showError(addressInput, 'ご住所を入力してください。');
-        isValid = false;
+        markInvalid(addressInput, 'ご住所を入力してください。');
       } else {
         clearError(addressInput);
       }
 
       const placeStatusSelect = document.getElementById('place_status');
       if (placeStatusSelect && placeStatusSelect.value === '') {
-        showError(placeStatusSelect, '今後のお住まいの検討状況を選択してください。');
-        isValid = false;
+        markInvalid(placeStatusSelect, '今後のお住まいの検討状況を選択してください。');
       } else {
         clearError(placeStatusSelect);
       }
 
       const accessSelect = document.getElementById('access_method');
       if (accessSelect && accessSelect.value === '') {
-        showError(accessSelect, 'JR東郷駅までお越しになる手段を選択してください。');
-        isValid = false;
+        markInvalid(accessSelect, 'JR東郷駅までお越しになる手段を選択してください。');
       } else {
         clearError(accessSelect);
       }
@@ -278,27 +354,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (nameEl) {
           if (nameEl.value.trim() === '') {
-            showError(nameEl, '同行者様のお名前を入力してください。');
-            isValid = false;
+            markInvalid(nameEl, '同行者様のお名前を入力してください。');
           } else {
             clearError(nameEl);
           }
         }
         if (ageEl) {
           if (ageEl.value.trim() === '') {
-            showError(ageEl, '同行者様の年齢を入力してください。');
-            isValid = false;
+            markInvalid(ageEl, '同行者様の年齢を入力してください。');
           } else if (isNaN(ageEl.value) || parseInt(ageEl.value, 10) < 0) {
-            showError(ageEl, '正しい年齢を入力してください。');
-            isValid = false;
+            markInvalid(ageEl, '正しい年齢を入力してください。');
           } else {
             clearError(ageEl);
           }
         }
         if (relEl) {
           if (relEl.value === '') {
-            showError(relEl, '代表者様との関係を選択してください。');
-            isValid = false;
+            markInvalid(relEl, '代表者様との関係を選択してください。');
           } else {
             clearError(relEl);
           }
@@ -308,8 +380,7 @@ document.addEventListener('DOMContentLoaded', () => {
       // 規約と個人情報保護方針への一括同意（市の11/24依頼：規約8を単独欄にせず一括同意）
       const privacyAgree = document.getElementById('privacy_agree');
       if (!privacyAgree.checked) {
-        showError(privacyAgree, '規約と個人情報保護方針への同意が必要です。');
-        isValid = false;
+        markInvalid(privacyAgree, '規約と個人情報保護方針への同意が必要です。');
       } else {
         clearError(privacyAgree);
       }
@@ -323,9 +394,10 @@ document.addEventListener('DOMContentLoaded', () => {
           errorSummary.textContent = '入力内容に ' + errorCount + ' 件の未入力・誤りがあります。赤く表示された項目をご確認ください。';
           errorSummary.classList.add('active');
         }
-        const firstError = form.querySelector('.has-error');
-        if (firstError) {
-          firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (firstInvalidInput) {
+          const container = errorContainer(firstInvalidInput) || firstInvalidInput;
+          container.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          try { firstInvalidInput.focus({ preventScroll: true }); } catch (err) {}
         }
         return;
       }
@@ -338,6 +410,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const originalButtonText = submitButton.textContent;
       submitButton.disabled = true;
       submitButton.textContent = '送信中...';
+      form.setAttribute('aria-busy', 'true');
 
       // 3人目以降の同行者
       const extraCompanions = [];
@@ -419,16 +492,17 @@ document.addEventListener('DOMContentLoaded', () => {
             updateCompanionBlocks();
           } else {
             console.error('GAS Error:', result.error);
-            alert('お申し込みの送信に失敗しました。システムエラーが発生した可能性があります。お手数ですが、少し時間をおいてからやり直すか、お問い合わせ窓口まで直接ご連絡ください。');
+            showFormSummaryError('お申し込みの送信に失敗しました。少し時間をおいてから再度お試しいただくか、下部のお問い合わせ窓口（050-3552-4484 / info@munakata.keizai.biz）までご連絡ください。');
           }
         })
         .catch((error) => {
           console.error('Submission error:', error);
-          alert('通信エラーが発生しました。インターネットの接続状況をご確認の上、再度お試しください。');
+          showFormSummaryError('通信エラーが発生しました。インターネットの接続状況をご確認のうえ再度お試しください。');
         })
         .finally(() => {
           submitButton.disabled = false;
           submitButton.textContent = originalButtonText;
+          form.removeAttribute('aria-busy');
         });
     });
 

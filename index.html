@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' https://script.google.com; object-src 'none'">
 
   <!-- Google tag (gtag.js) - Google アナリティクス（GA4） -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R87EMJB9LG"></script>
@@ -53,7 +54,9 @@
         "url": "https://iju-tour.munakatashi-otameshi-kyojyu.com/",
         "name": "宗像市暮らし体感バスツアー 特設サイト",
         "datePublished": "2026-08-01",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-26",
+        "author": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city" },
+        "publisher": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion" },
         "isPartOf": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#website" }
       },
       {
@@ -134,17 +137,18 @@
   <!-- Favicon & Theme -->
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#163C54">
+  <meta name="theme-color" content="#14364B">
 
-  <!-- Performance: Preload Hero Image & Non-blocking Fonts -->
-  <link rel="preload" as="image" href="assets/hero_panorama.webp" fetchpriority="high">
+  <!-- Performance: Responsive Hero Preload & Non-blocking Fonts -->
+  <link rel="preload" as="image" href="assets/hero_panorama_sp.webp" media="(max-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/hero_panorama.webp" media="(min-width: 769px)" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"></noscript>
 
-  <link rel="stylesheet" href="style.css?v=2.0.0">
+  <link rel="stylesheet" href="style.css?v=2.1.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">本文へスキップ</a>
@@ -169,6 +173,10 @@
           <li><a href="#trial" class="nav-link">お試し居住</a></li>
           <li><a href="#contact" class="nav-link">お問い合わせ</a></li>
         </ul>
+        <div class="nav-mobile-cta">
+          <p class="nav-mobile-cta-note">第2回 2027年1月16日(土) 開催<br>申込締切：<strong>1月11日(月)17:00</strong>（空きあり）</p>
+          <a href="tour2/#booking" class="btn btn-primary btn-sm">第2回に申し込む</a>
+        </div>
       </nav>
 
       <a href="tour2/#booking" class="header-cta"><span class="header-cta-long">第2回に</span>申し込む</a>
@@ -190,21 +198,21 @@
           <div class="hero-content">
             <div class="hero-meta-row">
               <span class="hero-kicker">福岡県宗像市 公式体験ツアー</span>
-              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>第2回 受付中（空きあり）</span>
+              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span class="status-pill-text">第2回 受付中（空きあり）</span></span>
             </div>
             <h1 class="hero-title">
               <span class="phrase">新しい暮らしの舞台を、</span><span class="phrase">探しに行こう。</span>
             </h1>
             <p class="hero-desc">
-              海と山に囲まれた自然豊かな福岡県宗像市。実際の街の様子、充実した子育て環境、そして先輩移住者のリアルな声を現地で体感する特別な1日をお届けします。
+              海と山に囲まれた福岡県宗像市。実際の街の様子や子育て環境、先輩移住者の<span class="phrase">リアルな声</span>を現地で体感する1日ツアーです。
             </p>
 
             <ul class="hero-facts">
               <li class="hero-fact">
-                <span class="hero-fact-label">開催</span>
+                <span class="hero-fact-label">次回開催</span>
                 <div class="hero-fact-main">
-                  <span class="hero-fact-value">2026年度 年3回</span>
-                  <span class="hero-fact-note">次回 1月16日(土)</span>
+                  <span class="hero-fact-value tnum">1/16(土)</span>
+                  <span class="hero-fact-note">2026年度 年3回開催</span>
                 </div>
               </li>
               <li class="hero-fact">
@@ -217,7 +225,7 @@
               <li class="hero-fact hero-fact--deadline">
                 <span class="hero-fact-label">申込締切</span>
                 <div class="hero-fact-main">
-                  <span class="hero-fact-value tnum">1/11(月) 17:00</span>
+                  <span class="hero-fact-value tnum">1/11 17:00</span>
                   <span class="hero-fact-note">定員20名・先着順</span>
                 </div>
               </li>
@@ -234,7 +242,10 @@
 
           <div class="hero-visual">
             <div class="hero-photo-frame">
-              <img src="assets/hero_panorama.webp" alt="福岡県宗像市の街並みと豊かな自然（東郷・赤間エリアの空撮）" width="1800" height="900" fetchpriority="high" decoding="async">
+              <picture>
+                <source media="(max-width: 768px)" srcset="assets/hero_panorama_sp.webp" width="720" height="960">
+                <img src="assets/hero_panorama.webp" alt="福岡県宗像市の街並みと豊かな自然（東郷・赤間エリアの空撮）" width="1800" height="900" fetchpriority="high" decoding="async">
+              </picture>
               <span class="hero-photo-caption">福岡県宗像市・街並みと自然</span>
             </div>
             <figure class="hero-photo-inset">
@@ -246,7 +257,7 @@
       </div>
     </section>
 
-    <!-- 第2回の告知帯 -->
+    <!-- 第2回の告知帯（視線重複を抑えた1行ステータスバー） -->
     <section class="announce-band" aria-label="第2回の参加者募集">
       <div class="container announce-inner">
         <div class="announce-copy">
@@ -258,8 +269,8 @@
             <span class="phrase">第2回 2027年1月16日(土)</span><span class="announce-sep" aria-hidden="true">｜</span><span class="phrase">申込締切 1月11日(月)17:00</span>
           </p>
         </div>
-        <a href="tour2/" class="btn btn-inverse btn-sm">
-          第2回の詳細・お申し込み
+        <a href="tour2/#booking" class="announce-link">
+          申込フォームへ
           <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
       </div>
@@ -269,7 +280,10 @@
     <section id="tours" class="section section--canvas">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Tour Lineup</span>
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="section-subtitle">Tour Lineup</span>
+          </div>
           <h2 class="section-title">開催一覧</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -369,7 +383,10 @@
     <section id="about" class="section section--surface">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Overview</span>
+          <div class="section-eyebrow">
+            <span class="section-index">02</span>
+            <span class="section-subtitle">Overview</span>
+          </div>
           <h2 class="section-title">事業の概要</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -405,7 +422,7 @@
     </section>
 
     <!-- お試し居住の案内 -->
-    <section id="trial" class="section section--warm">
+    <section id="trial" class="section section--warm section--compact">
       <div class="container">
         <div class="trial-card reveal">
           <div>
@@ -438,9 +455,9 @@
             <span class="footer-logo-name">宗像市暮らし体感バスツアー</span>
           </div>
           <p class="footer-desc">
-            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加を心よりお待ちしております。
+            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加をお待ちしております。
           </p>
-          <p class="footer-updated">最終更新：<time datetime="2026-12-25">2026年12月25日</time></p>
+          <p class="footer-updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
         </div>
 
         <div>
@@ -479,7 +496,7 @@
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 移住・定住ポータルサイト「ムナカタに住む。」</span>
+              <span>宗像市 移住・定住ポータルサイト<wbr><span class="phrase">「ムナカタに住む。」</span></span>
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
@@ -499,6 +516,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=2.0.0" defer></script>
+  <script src="app.js?v=2.1.0" defer></script>
 </body>
 </html>

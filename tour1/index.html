@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' https://script.google.com; object-src 'none'">
 
   <!-- Google tag (gtag.js) - Google アナリティクス（GA4） -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R87EMJB9LG"></script>
@@ -40,18 +41,35 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "GovernmentOrganization",
+        "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city",
+        "name": "福岡県宗像市（経営企画課）",
+        "url": "https://www.city.munakata.lg.jp/",
+        "telephone": "0940-36-1284"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion",
+        "name": "株式会社Comunion",
+        "url": "https://comunion.jp",
+        "telephone": "050-3552-4484",
+        "email": "info@munakata.keizai.biz"
+      },
+      {
         "@type": "WebPage",
         "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/tour1/#webpage",
         "url": "https://iju-tour.munakatashi-otameshi-kyojyu.com/tour1/",
         "name": "【開催の記録】第1回 宗像市暮らし体感バスツアー",
         "datePublished": "2026-11-30",
-        "dateModified": "2026-12-25",
-        "inLanguage": "ja"
+        "dateModified": "2026-12-26",
+        "inLanguage": "ja",
+        "author": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city" },
+        "publisher": { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion" }
       },
       {
         "@type": "Event",
         "name": "【第1回】親子で体感！むなかた子ども大学×宗像ライフ体感ツアー",
-        "description": "2026年11月3日(火・祝)にむなかた子ども大学メインキャンパスと連動して開催した第1回ツアーの開催記録。",
+        "description": "2026年11月3日(火・祝)にむなかた子ども大学メインキャンパスと連動して開催した第1回ツアーの開催記録（開催終了）。",
         "url": "https://iju-tour.munakatashi-otameshi-kyojyu.com/tour1/",
         "image": "https://iju-tour.munakatashi-otameshi-kyojyu.com/assets/tour1/tour1_01.webp",
         "startDate": "2026-11-03T09:15:00+09:00",
@@ -71,17 +89,8 @@
           }
         },
         "organizer": [
-          {
-            "@type": "GovernmentOrganization",
-            "name": "福岡県宗像市（経営企画課）",
-            "url": "https://www.city.munakata.lg.jp/"
-          },
-          {
-            "@type": "Organization",
-            "name": "株式会社Comunion",
-            "url": "https://comunion.jp",
-            "telephone": "050-3552-4484"
-          }
+          { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#munakata-city" },
+          { "@id": "https://iju-tour.munakatashi-otameshi-kyojyu.com/#comunion" }
         ]
       },
       {
@@ -108,7 +117,7 @@
   <!-- Favicon & Theme -->
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#163C54">
+  <meta name="theme-color" content="#14364B">
 
   <!-- Performance -->
   <link rel="preload" as="image" href="../assets/tour1/tour1_01.webp" fetchpriority="high">
@@ -118,7 +127,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"></noscript>
 
-  <link rel="stylesheet" href="../style.css?v=2.0.0">
+  <link rel="stylesheet" href="../style.css?v=2.1.0">
 </head>
 <body>
   <a href="#main-content" class="skip-link">本文へスキップ</a>
@@ -144,6 +153,10 @@
           <li><a href="#voices" class="nav-link">参加者の声</a></li>
           <li><a href="../" class="nav-link">事業トップへ</a></li>
         </ul>
+        <div class="nav-mobile-cta">
+          <p class="nav-mobile-cta-note">次回：第2回 2027年1月16日(土) 開催<br>申込締切：<strong>1月11日(月)17:00</strong>（空きあり）</p>
+          <a href="../tour2/#booking" class="btn btn-primary btn-sm">第2回に申し込む</a>
+        </div>
       </nav>
 
       <a href="../tour2/#booking" class="header-cta"><span class="header-cta-long">第2回に</span>申し込む</a>
@@ -184,7 +197,7 @@
               <li class="hero-fact">
                 <span class="hero-fact-label">開催日</span>
                 <div class="hero-fact-main">
-                  <span class="hero-fact-value">2026年11月3日(火・祝)</span>
+                  <span class="hero-fact-value tnum">2026/11/3(火・祝)</span>
                   <span class="hero-fact-note">開催終了</span>
                 </div>
               </li>
@@ -224,7 +237,10 @@
     <section id="record" class="section section--surface">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Record</span>
+          <div class="section-eyebrow">
+            <span class="section-index">01</span>
+            <span class="section-subtitle">Record</span>
+          </div>
           <h2 class="section-title">開催の記録</h2>
           <span class="section-rule" aria-hidden="true"></span>
           <p class="section-lead">
@@ -251,7 +267,10 @@
     <section id="kids-univ" class="section section--canvas">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Munakata Kids University</span>
+          <div class="section-eyebrow">
+            <span class="section-index">02</span>
+            <span class="section-subtitle">Munakata Kids University</span>
+          </div>
           <h2 class="section-title">むなかた子ども大学とは</h2>
           <span class="section-rule" aria-hidden="true"></span>
           <p class="section-lead">
@@ -289,11 +308,14 @@
       </div>
     </section>
 
-    <!-- Itinerary Section -->
+    <!-- Itinerary Section (Compact Editorial Split) -->
     <section id="itinerary" class="section section--surface">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Schedule</span>
+          <div class="section-eyebrow">
+            <span class="section-index">03</span>
+            <span class="section-subtitle">Schedule</span>
+          </div>
           <h2 class="section-title">当日のスケジュール</h2>
           <span class="section-rule" aria-hidden="true"></span>
         </div>
@@ -303,42 +325,54 @@
         <div class="timeline">
           <div class="timeline-item reveal">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">09:15 〜</span>
-                <h3 class="timeline-title">グローバルアリーナ 集合・受付</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">09:15 〜</span>
+                  <h3 class="timeline-title">グローバルアリーナ 集合・受付</h3>
+                </div>
+                <p class="timeline-desc">現地集合で、グローバルアリーナ（宗像市吉留46-1）に本ツアーの受付を設けました。当日の流れの説明と自己紹介のあと、お子様と一緒に「むなかた子ども大学」の会場へ案内しました。</p>
               </div>
-              <p class="timeline-desc">現地集合で、グローバルアリーナ（宗像市吉留46-1）に本ツアーの受付を設けました。当日の流れの説明と自己紹介のあと、お子様と一緒に「むなかた子ども大学」の会場へ案内しました。</p>
-              <div class="timeline-media">
-                <img src="../assets/reception.webp" alt="集合・受付の様子（イメージ）" width="800" height="600" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">〜 11:15頃</span>
-                <h3 class="timeline-title">むなかた子ども大学「はじめの会」・講座見学</h3>
-              </div>
-              <p class="timeline-desc">お子様は選んだコースの講座へ。保護者の方は「はじめの会」のあと、見学可能なコースを中心に、スタッフがまとめて会場を案内しました。</p>
-              <div class="timeline-media">
-                <img src="../assets/kidsuniv_lecture.webp" alt="むなかた子ども大学の講座の様子" width="800" height="633" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/reception.webp" alt="集合・受付の様子（イメージ）" width="800" height="600" loading="lazy" decoding="async">
+                </div>
               </div>
             </div>
           </div>
 
           <div class="timeline-item reveal">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">11:20 〜 11:50頃</span>
-                <h3 class="timeline-title">貸切バスで日の里エリアへ移動</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">〜 11:15頃</span>
+                  <h3 class="timeline-title">むなかた子ども大学「はじめの会」・講座見学</h3>
+                </div>
+                <p class="timeline-desc">お子様は選んだコースの講座へ。保護者の方は「はじめの会」のあと、見学可能なコースを中心に、スタッフがまとめて会場を案内しました。</p>
               </div>
-              <p class="timeline-desc">保護者の方（未就学児のお子様もご一緒に）は貸切バスで日の里エリアへ。車内では事務局スタッフが、宗像の暮らしや街の様子を紹介しました。</p>
-              <div class="timeline-media">
-                <img src="../assets/bus_interior.webp" alt="貸切バス車内の様子（イメージ）" width="800" height="600" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/kidsuniv_lecture.webp" alt="むなかた子ども大学の講座の様子" width="800" height="633" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">11:20 〜 11:50頃</span>
+                  <h3 class="timeline-title">貸切バスで日の里エリアへ移動</h3>
+                </div>
+                <p class="timeline-desc">保護者の方（未就学児のお子様もご一緒に）は貸切バスで日の里エリアへ。車内では事務局スタッフが、宗像の暮らしや街の様子を紹介しました。</p>
+              </div>
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/bus_interior.webp" alt="貸切バス車内の様子（イメージ）" width="800" height="600" loading="lazy" decoding="async">
+                </div>
               </div>
             </div>
           </div>
@@ -356,42 +390,54 @@
 
           <div class="timeline-item reveal">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">13:10 〜 14:00</span>
-                <h3 class="timeline-title">モデルハウス・分譲住宅 見学（日の里）</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">13:10 〜 14:00</span>
+                  <h3 class="timeline-title">モデルハウス・分譲住宅 見学（日の里）</h3>
+                </div>
+                <p class="timeline-desc">バスで約10分移動し、日の里エリアの新しいモデルハウス・分譲住宅を見学しました。住宅設備や間取り、周辺の住環境を見て回りました。</p>
               </div>
-              <p class="timeline-desc">バスで約10分移動し、日の里エリアの新しいモデルハウス・分譲住宅を見学しました。住宅設備や間取り、周辺の住環境を見て回りました。</p>
-              <div class="timeline-media">
-                <img src="../assets/toyotahome_exterior.webp" alt="協力ハウスメーカー トヨタホームの分譲住宅外観" width="920" height="613" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">14:00 〜 14:30頃</span>
-                <h3 class="timeline-title">くりえいと宗像周辺の車窓見学</h3>
-              </div>
-              <p class="timeline-desc">大型ショッピングモールや多彩な店舗が立ち並ぶ「くりえいと宗像」周辺をバスの車窓から見学しながら、グローバルアリーナへ戻りました。</p>
-              <div class="timeline-media">
-                <img src="../assets/create_munakata.webp" alt="くりえいと宗像 街並み" width="920" height="575" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/toyotahome_exterior.webp" alt="協力ハウスメーカー トヨタホームの分譲住宅外観" width="920" height="613" loading="lazy" decoding="async">
+                </div>
               </div>
             </div>
           </div>
 
           <div class="timeline-item reveal">
             <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <span class="timeline-time">14:30頃 〜 15:30頃</span>
-                <h3 class="timeline-title">「終わりの会」見学・現地解散</h3>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">14:00 〜 14:30頃</span>
+                  <h3 class="timeline-title">くりえいと宗像周辺の車窓見学</h3>
+                </div>
+                <p class="timeline-desc">大型ショッピングモールや多彩な店舗が立ち並ぶ「くりえいと宗像」周辺をバスの車窓から見学しながら、グローバルアリーナへ戻りました。</p>
               </div>
-              <p class="timeline-desc">グローバルアリーナ到着後、お子様の1日の学びを締めくくる「終わりの会」の様子を見学しました。終了後にお子様と合流し、15:30頃に現地解散しました。</p>
-              <div class="timeline-media">
-                <img src="../assets/kidsuniv_closing.webp" alt="むなかた子ども大学「終わりの会」の様子" width="1024" height="575" loading="lazy" decoding="async">
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/create_munakata.webp" alt="くりえいと宗像 街並み" width="920" height="575" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card timeline-split">
+              <div class="timeline-body">
+                <div class="timeline-head">
+                  <span class="timeline-time">14:30頃 〜 15:30頃</span>
+                  <h3 class="timeline-title">「終わりの会」見学・現地解散</h3>
+                </div>
+                <p class="timeline-desc">グローバルアリーナ到着後、お子様の1日の学びを締めくくる「終わりの会」の様子を見学しました。終了後にお子様と合流し、15:30頃に現地解散しました。</p>
+              </div>
+              <div class="timeline-media-col">
+                <div class="timeline-media">
+                  <img src="../assets/kidsuniv_closing.webp" alt="むなかた子ども大学「終わりの会」の様子" width="1024" height="575" loading="lazy" decoding="async">
+                </div>
               </div>
             </div>
           </div>
@@ -403,7 +449,10 @@
     <section id="voices" class="section section--warm">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-subtitle">Voices &amp; Photos</span>
+          <div class="section-eyebrow">
+            <span class="section-index">04</span>
+            <span class="section-subtitle">Voices &amp; Photos</span>
+          </div>
           <h2 class="section-title">当日の様子・参加者の声</h2>
           <span class="section-rule" aria-hidden="true"></span>
           <p class="section-lead">第1回にご参加いただいた皆様のアンケートより一部抜粋してご紹介します。</p>
@@ -412,11 +461,15 @@
         <div class="voices-layout reveal">
           <div class="gallery-grid">
             <figure class="gallery-card">
-              <img src="../assets/tour1/tour1_01.webp" alt="グローバルアリーナの体育館で、むなかた子ども大学の会場を客席側から見ている参加者の後ろ姿" width="1200" height="900" loading="lazy" decoding="async">
+              <div class="gallery-media">
+                <img src="../assets/tour1/tour1_01.webp" alt="グローバルアリーナの体育館で、むなかた子ども大学の会場を客席側から見ている参加者の後ろ姿" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
               <figcaption>グローバルアリーナの体育館。客席側から、むなかた子ども大学の会場を見学しました。</figcaption>
             </figure>
             <figure class="gallery-card">
-              <img src="../assets/tour1/tour1_02.webp" alt="トヨタホームのモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async">
+              <div class="gallery-media">
+                <img src="../assets/tour1/tour1_02.webp" alt="トヨタホームのモデルハウスの前に集まった参加者" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
               <figcaption>日の里のモデルハウス（トヨタホーム）の前に集まった様子です。</figcaption>
             </figure>
           </div>
@@ -457,9 +510,9 @@
             <span class="footer-logo-name">宗像市暮らし体感バスツアー</span>
           </div>
           <p class="footer-desc">
-            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加を心よりお待ちしております。
+            宗像市は、福岡市と北九州市の中間に位置し、都市へのアクセスと豊かな自然を両立した「ちょうどいい田舎」です。皆さまのご参加をお待ちしております。
           </p>
-          <p class="footer-updated">最終更新：<time datetime="2026-12-25">2026年12月25日</time></p>
+          <p class="footer-updated">最終更新：<time datetime="2026-12-26">2026年12月26日</time></p>
         </div>
 
         <div>
@@ -498,7 +551,7 @@
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://www.city.munakata.lg.jp/live/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
-              <span>宗像市 移住・定住ポータルサイト「ムナカタに住む。」</span>
+              <span>宗像市 移住・定住ポータルサイト<wbr><span class="phrase">「ムナカタに住む。」</span></span>
               <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             </a>
             <a href="https://munakatashi-otameshi-kyojyu.com/" target="_blank" rel="noopener noreferrer" class="footer-link-card">
@@ -518,6 +571,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=2.0.0" defer></script>
+  <script src="../app.js?v=2.1.0" defer></script>
 </body>
 </html>
