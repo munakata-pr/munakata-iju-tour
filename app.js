@@ -145,7 +145,9 @@ document.addEventListener('DOMContentLoaded', () => {
         menuToggle.focus();
       }
     });
-    window.matchMedia('(min-width: 1025px)').addEventListener('change', () => setMenuOpen(false));
+    // 古い iPhone（iOS 13 以前）にはこの命令がない。ここで止まると、下の申込フォームまで動かなくなる
+    const wide = window.matchMedia('(min-width: 1025px)');
+    if (wide.addEventListener) wide.addEventListener('change', () => setMenuOpen(false));
   }
 
   // 2. #privacy などで移動したとき、閉じている項目を開いてから見せる
